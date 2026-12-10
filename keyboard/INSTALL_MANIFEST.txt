@@ -1,0 +1,7 @@
+# Source path -> root-owned destination path (all files mode 0644)
+keyboard/emoticons.qml -> /usr/share/maliit/plugins/com/jolla/layouts/emoticons.qml
+keyboard/EmojiPictureKey.qml -> /usr/share/maliit/plugins/com/jolla/layouts/EmojiPictureKey.qml
+keyboard/layouts_emoticons.conf -> /usr/share/maliit/plugins/com/jolla/layouts/layouts_emoticons.conf
+keyboard/twemoji/LICENSE-GRAPHICS -> /usr/share/maliit/plugins/com/jolla/layouts/twemoji/LICENSE-GRAPHICS
+keyboard/twemoji/NOTICE -> /usr/share/maliit/plugins/com/jolla/layouts/twemoji/NOTICE
+keyboard/twemoji/72x72/*.png -> /usr/share/maliit/plugins/com/jolla/layouts/twemoji/72x72/*.png
