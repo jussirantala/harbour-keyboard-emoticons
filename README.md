@@ -1,84 +1,89 @@
-# Sailfish OS 5.2 color emoji keyboard layout
+# Emoticons keyboard for Sailfish OS
 
-This project stages an additional selectable Jolla/Maliit keyboard layout. It does not modify the active keyboard or any system file.
+A color emoji keyboard layout for Sailfish OS 5.2 that adds 260 Twemoji emoji to
+the Jolla (Maliit) keyboard. The layout presents a vertically scrolling grid;
+tapping a key inserts one emoji, dragging scrolls without inserting. Released as
+a noarch RPM on [GitHub Releases](https://github.com/jussirantala/harbour-keyboard-emoticons/releases).
 
-## Repository scope
+![Emoticons keyboard layout with a grid of colorful animal emoji](docs/emoticons-keyboard.png)
 
-This repository only stages and validates files. It does not inspect or assume the state of any particular device, and it performs no installation, settings change, publishing, or other system modification. Installation into the root-owned layout directory is a separate, explicitly approved operation.
+## Features
 
-## Layout
+- 260 color emoji in nine groups: faces/emotions (59), gestures/people (31),
+  hearts (15), animals/nature (40), food (30), activities (20), travel (25),
+  objects (25), symbols (15).
+- Vertically scrolling grid: 8 columns in portrait, 12 in landscape.
+- Tap inserts one emoji; dragging scrolls the view without inserting.
+- Bottom row: ABC (return to previous layout), space, enter, backspace.
+- Ambiguous symbols (❤️ ✌️ ✈️ ⚠️) are sent with U+FE0F to force emoji
+  presentation.
+- Split mode is not supported (the scrolling grid cannot preserve split-row geometry).
 
-`keyboard/emoticons.qml` provides a vertically flickable, clipped grid containing **260** picture keys (8 columns in portrait, 12 in landscape). It retains all 80 entries from the original keyboard and expands them in nine groups: faces/emotions (59), gestures/people (31), hearts (15), animals/nature (40), food (30), activities (20), travel (25), objects (25), and symbols (15). `keyboard/emoji-manifest.tsv` is the canonical mapping and asset inventory; the QML model is generated from it and validation requires an exact match. The fixed bottom row retains ABC/previous-layout, space, enter, and backspace controls. Split mode is disabled because a scrolling grid cannot preserve the stock split-row geometry safely.
+## Installation
 
-Each grid delegate handles its own click, following the installed `HwrLayout.qml` precedent for clickable delegates inside a `SilicaFlickable`. A click calls the installed `MInputMethodQuick.sendCommit(text)` API directly. The `GridView` steals a gesture after it becomes a drag, so a tap commits one emoji while a vertical drag scrolls without selecting keys along its path. The delegate deliberately is not a `KeyBase` and has no `keyType`, avoiding keyboard-wide drag-selection behavior.
+Download the RPM from [GitHub Releases](https://github.com/jussirantala/harbour-keyboard-emoticons/releases)
+(v1.0.0) and install it:
 
-`allowSwipeGesture` remains disabled, but the effect of this property on horizontal layout switching is not established by the installed QML and must be tested on-device.
-
-![Emoticons keyboard showing a teal grid of colorful animal emoji keys](docs/emoticons-keyboard.png)
-
-*Screenshot of the initial 80-emoji Emoticons layout running on Sailfish OS 5.2; the current layout contains 260 emoji.*
-
-## Licensing and third-party material
-
-Project-authored QML, scripts, tests, and documentation are Copyright 2026 Jussi Rantala and licensed under the BSD 3-Clause License in `LICENSE`.
-
-The 260 bundled PNG files are separate third-party material: unmodified Twemoji graphics from [`jdecked/twemoji` v15.1.0](https://github.com/jdecked/twemoji/tree/v15.1.0/assets/72x72), licensed under **CC BY 4.0**, not BSD-3-Clause. Upstream identifies copyrights for the project as Copyright (c) 2022-present Jason Sofonia & Justine De Caires and Copyright (c) 2014-2021 Twitter. Attribution and source details are in `keyboard/twemoji/NOTICE`; the complete graphics license is in `keyboard/twemoji/LICENSE-GRAPHICS`.
-
-No other copied project material is known. The layout structure was informed by installed Jolla QML APIs and precedent, but no Jolla source block is copied into this repository.
-
-## Baseline upgrade considerations
-
-`keyboard/UPGRADE_MANIFEST.txt` describes the staged upgrade from 80 to 260 entries. The expansion retains every original key while keeping the same registration, direct-commit delegate, geometry, controls, local Twemoji origin, and notices. The intentional U+FE0F upgrades for ambiguous symbols such as `❤️` and `✌️` are retained.
-
-A future installer must first back up the existing layout to the explicitly named destination in that manifest and verify its inventory. Copy new pictures first, then supporting files, and atomically replace `emoticons.qml` last. Restore is likewise inventory-driven; do not use blanket removal. This repository does not perform the privileged operation.
-
-## Proposed privileged installation (not performed)
-
-The complete source-to-destination list is in `keyboard/INSTALL_MANIFEST.txt`. Installation must add the listed files under `/usr/share/maliit/plugins/com/jolla/layouts/` without replacing stock files. Files should be root-owned and mode 0644; directories should be mode 0755.
-
-After an approved installation, restart the keyboard/session, enable **Emoticons** in Settings > Text input > Keyboards, and add `emoticons.qml` to the device's existing enabled-layout list. Generic example only:
-
-```
-['first-existing-layout.qml', 'second-existing-layout.qml', 'emoticons.qml']
+```sh
+devel-su pkcon install-local harbour-keyboard-emoticons-1.0.0-1.noarch.rpm
 ```
 
-Record the exact original enabled-layout value before changing it. Do not enable both emoji-type layouts simultaneously; Sailfish settings treats `type=emojis` specially.
+Alternatively, tap the `.rpm` file in the file manager to trigger installation.
 
-## Exact safe rollback
+Then enable **Emoticons** in **Settings > Text input > Keyboards** and switch
+to it with the keyboard's normal layout switching.
 
-Before upgrading an existing 80-entry installation, save the original enabled-layout value and its device-specific settings key. Back up the installed layout to `/var/lib/sailfish-emoticons-layout/backups/80-emoji-before-260/`, including the three named QML/conf files, both notice/license files, and the complete `twemoji/72x72/` directory. Record and verify a sorted path/checksum inventory there.
+**Note:** Do not enable this layout together with the stock emoji layout; both
+are registered as `type=emojis` and conflict. If the layout does not appear after
+installation, restart the keyboard:
 
-Rollback must restore the exact original settings value, atomically restore `emoticons.qml`, restore `EmojiPictureKey.qml` and `layouts_emoticons.conf`, then restore the exact backed-up notice/license and PNG paths. Verify every restored path and checksum against the backup inventory before restarting the keyboard/session. Remove only expansion paths identified by a verified pre/post inventory; never remove the whole `twemoji/` directory or use a blanket wildcard removal.
+```sh
+systemctl --user restart maliit-server
+```
 
-For a fresh installation with no prior layout, remove only the exact paths recorded as newly created during that installation. Settings keys and restart commands vary by Sailfish OS/device version; capture and reuse the supported tooling for that device rather than guessing.
+or reboot.
 
-## RPM packaging and CI
+## Uninstall
 
-Reproducible, unprivileged RPM build instructions, manual-install migration notes, and GitHub Actions release behavior are documented in [PACKAGING.md](PACKAGING.md). Packaging and CI do not install files, alter settings, restart Maliit, or publish unless an intentional matching version tag is pushed.
+Disable the layout in Settings first, then:
 
-## Validation
+```sh
+devel-su pkcon remove harbour-keyboard-emoticons
+```
 
-From the project directory run:
+## Building
+
+From the repository root:
 
 ```sh
 ./validate.sh
+./scripts/build-rpm.sh
+./scripts/validate-rpm.sh dist/harbour-keyboard-emoticons-1.0.0-1.noarch.rpm
 ```
 
-It checks registration, the self-click/direct-commit path, absence of `KeyBase`/`keyType` in the grid delegate, 260 unique mappings in nine ordered categories, PNG signatures and dimensions, attribution/license files, and manifest coverage. Where available, it also runs an isolated Qt Quick Test that verifies a tap fires exactly one delegate click and a vertical drag is stolen by a `Flickable` without clicking.
+`keyboard/emoji-manifest.tsv` is the canonical emoji list; the QML model must
+match it exactly and `validate.sh` enforces this. Packaging and release details
+are in [PACKAGING.md](PACKAGING.md).
 
-The files were compared with installed Sailfish OS 5.2 `HwrLayout.qml` (`SilicaFlickable` plus clickable `BackgroundItem` delegates) and `InputHandler.qml`/other installed users of `MInputMethodQuick.sendCommit`. The isolated test checks Qt 5.6 pointer delivery, not the complete Maliit environment.
+The RPM requires `jolla-keyboard >= 0.10.4` and contains no scriptlets.
 
-## On-device test plan (requires separate approval)
+## How it works
 
-After recording rollback state and installing only the manifest:
+`keyboard/emoticons.qml` is a clipped `GridView` of `EmojiPictureKey`
+(`BackgroundItem`) delegates. Each delegate calls
+`MInputMethodQuick.sendCommit(text)` directly on click rather than being a
+`KeyBase`, so the keyboard's drag-selection behavior does not apply: once a
+gesture becomes a drag, the `GridView` takes it and scrolls. This follows the
+stock `HwrLayout.qml` pattern for clickable delegates inside a flickable.
 
-1. Tap several emojis at the top and after scrolling; each tap must insert exactly one mapped Unicode string.
-2. Slowly drag and flick vertically starting on delegates; scrolling must insert nothing.
-3. Verify swipe-down-to-close from an appropriate area outside the grid.
-4. Test portrait and landscape sizing, clipping, and scrolling.
-5. Test ABC/previous-layout, space, enter, and press/hold backspace.
-6. Switch repeatedly among existing layouts and Emoticons.
-7. Test insertion in multiple applications, including ambiguous symbols such as `❤️`, `✌️`, `✈️`, and `⚠️`, which now include U+FE0F to request emoji presentation.
-8. Perform the rollback above and verify restoration.
+## License
 
-The expanded grid uses `GridView` delegates, so only visible and cached keys are instantiated. Actual rendering, Maliit integration, orientation behavior, and application insertion remain manual on-device tests. No system files, settings, active layouts, phone UI, or application data were changed in this pass.
+Project-authored QML, scripts, tests, and documentation are Copyright 2026
+Jussi Rantala, licensed under the BSD 3-Clause License in `LICENSE`.
+
+The 260 bundled PNG files are separate third-party material: unmodified
+Twemoji graphics from [jdecked/twemoji v15.1.0](https://github.com/jdecked/twemoji/tree/v15.1.0/assets/72x72),
+licensed under **CC BY 4.0**. Upstream identifies copyrights as Copyright (c)
+2022-present Jason Sofonia & Justine De Caires and Copyright (c) 2014-2021
+Twitter. Attribution details are in `keyboard/twemoji/NOTICE`; the full graphics
+license is in `keyboard/twemoji/LICENSE-GRAPHICS`.
