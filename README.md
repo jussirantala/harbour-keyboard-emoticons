@@ -14,6 +14,10 @@ Each grid delegate handles its own click, following the installed `HwrLayout.qml
 
 `allowSwipeGesture` remains disabled, but the effect of this property on horizontal layout switching is not established by the installed QML and must be tested on-device.
 
+![Emoticons keyboard showing a teal grid of colorful animal emoji keys](docs/emoticons-keyboard.png)
+
+*The initial 80-emoji Emoticons layout running on Sailfish OS 5.2.*
+
 ## Licensing and third-party material
 
 Project-authored QML, scripts, tests, and documentation are Copyright 2026 Jussi Rantala and licensed under the BSD 3-Clause License in `LICENSE`.
