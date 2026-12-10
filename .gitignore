@@ -2,3 +2,4 @@ progress.md
 *.swp
 *~
 .DS_Store
+dist/

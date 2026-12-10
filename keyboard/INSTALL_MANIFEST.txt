@@ -4,4 +4,5 @@ keyboard/EmojiPictureKey.qml -> /usr/share/maliit/plugins/com/jolla/layouts/Emoj
 keyboard/layouts_emoticons.conf -> /usr/share/maliit/plugins/com/jolla/layouts/layouts_emoticons.conf
 keyboard/twemoji/LICENSE-GRAPHICS -> /usr/share/maliit/plugins/com/jolla/layouts/twemoji/LICENSE-GRAPHICS
 keyboard/twemoji/NOTICE -> /usr/share/maliit/plugins/com/jolla/layouts/twemoji/NOTICE
-keyboard/twemoji/72x72/*.png -> /usr/share/maliit/plugins/com/jolla/layouts/twemoji/72x72/*.png
+keyboard/twemoji/72x72/*.png -> /usr/share/maliit/plugins/com/jolla/layouts/twemoji/72x72/*.png (exactly the 260 PNG filenames in keyboard/emoji-manifest.tsv)
+# Canonical QML/install/upgrade inventory (not required by the runtime): keyboard/emoji-manifest.tsv
