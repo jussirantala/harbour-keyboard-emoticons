@@ -1,261 +1,1898 @@
 category	unicodeText	assetFile
-faces/emotions	😀	1f600.png
-faces/emotions	😃	1f603.png
-faces/emotions	😄	1f604.png
-faces/emotions	😁	1f601.png
-faces/emotions	😆	1f606.png
-faces/emotions	😅	1f605.png
-faces/emotions	😂	1f602.png
-faces/emotions	🤣	1f923.png
-faces/emotions	😊	1f60a.png
-faces/emotions	😇	1f607.png
-faces/emotions	🙂	1f642.png
-faces/emotions	🙃	1f643.png
-faces/emotions	😉	1f609.png
-faces/emotions	😌	1f60c.png
-faces/emotions	😍	1f60d.png
-faces/emotions	🥰	1f970.png
-faces/emotions	😘	1f618.png
-faces/emotions	😗	1f617.png
-faces/emotions	😙	1f619.png
-faces/emotions	😚	1f61a.png
-faces/emotions	😋	1f60b.png
-faces/emotions	😛	1f61b.png
-faces/emotions	😝	1f61d.png
-faces/emotions	😜	1f61c.png
-faces/emotions	🤪	1f92a.png
-faces/emotions	🤨	1f928.png
-faces/emotions	🧐	1f9d0.png
-faces/emotions	🤓	1f913.png
-faces/emotions	😎	1f60e.png
-faces/emotions	🥸	1f978.png
-faces/emotions	🤩	1f929.png
-faces/emotions	🥳	1f973.png
-faces/emotions	😏	1f60f.png
-faces/emotions	😒	1f612.png
-faces/emotions	😞	1f61e.png
-faces/emotions	😔	1f614.png
-faces/emotions	😟	1f61f.png
-faces/emotions	😕	1f615.png
-faces/emotions	🙁	1f641.png
-faces/emotions	☹️	2639.png
-faces/emotions	😣	1f623.png
-faces/emotions	😖	1f616.png
-faces/emotions	😫	1f62b.png
-faces/emotions	😩	1f629.png
-faces/emotions	🥺	1f97a.png
-faces/emotions	😢	1f622.png
-faces/emotions	😭	1f62d.png
-faces/emotions	😤	1f624.png
-faces/emotions	😠	1f620.png
-faces/emotions	😡	1f621.png
-faces/emotions	🤔	1f914.png
-faces/emotions	🤐	1f910.png
-faces/emotions	🤗	1f917.png
-faces/emotions	😱	1f631.png
-faces/emotions	😴	1f634.png
-faces/emotions	🤮	1f92e.png
-faces/emotions	💩	1f4a9.png
-faces/emotions	👻	1f47b.png
-faces/emotions	👀	1f440.png
-gestures/people	👋	1f44b.png
-gestures/people	🤚	1f91a.png
-gestures/people	🖐️	1f590.png
-gestures/people	✋	270b.png
-gestures/people	🖖	1f596.png
-gestures/people	👌	1f44c.png
-gestures/people	🤌	1f90c.png
-gestures/people	🤏	1f90f.png
-gestures/people	✌️	270c.png
-gestures/people	🤞	1f91e.png
-gestures/people	🤟	1f91f.png
-gestures/people	🤘	1f918.png
-gestures/people	🤙	1f919.png
-gestures/people	👈	1f448.png
-gestures/people	👉	1f449.png
-gestures/people	👆	1f446.png
-gestures/people	🖕	1f595.png
-gestures/people	👇	1f447.png
-gestures/people	☝️	261d.png
-gestures/people	👍	1f44d.png
-gestures/people	👎	1f44e.png
-gestures/people	✊	270a.png
-gestures/people	👊	1f44a.png
-gestures/people	🤛	1f91b.png
-gestures/people	🤜	1f91c.png
-gestures/people	👏	1f44f.png
-gestures/people	🙌	1f64c.png
-gestures/people	👐	1f450.png
-gestures/people	🤝	1f91d.png
-gestures/people	🙏	1f64f.png
-gestures/people	💪	1f4aa.png
-hearts	❤️	2764.png
-hearts	🧡	1f9e1.png
-hearts	💛	1f49b.png
-hearts	💚	1f49a.png
-hearts	💙	1f499.png
-hearts	💜	1f49c.png
-hearts	🤎	1f90e.png
-hearts	🖤	1f5a4.png
-hearts	🤍	1f90d.png
-hearts	💔	1f494.png
-hearts	❣️	2763.png
-hearts	💕	1f495.png
-hearts	💞	1f49e.png
-hearts	💓	1f493.png
-hearts	💗	1f497.png
-animals/nature	🐶	1f436.png
-animals/nature	🐱	1f431.png
-animals/nature	🐭	1f42d.png
-animals/nature	🐹	1f439.png
-animals/nature	🐰	1f430.png
-animals/nature	🦊	1f98a.png
-animals/nature	🐻	1f43b.png
-animals/nature	🐼	1f43c.png
-animals/nature	🐻‍❄️	1f43b-200d-2744-fe0f.png
-animals/nature	🐨	1f428.png
-animals/nature	🐯	1f42f.png
-animals/nature	🦁	1f981.png
-animals/nature	🐮	1f42e.png
-animals/nature	🐷	1f437.png
-animals/nature	🐸	1f438.png
-animals/nature	🐵	1f435.png
-animals/nature	🙈	1f648.png
-animals/nature	🙉	1f649.png
-animals/nature	🙊	1f64a.png
-animals/nature	🐔	1f414.png
-animals/nature	🐧	1f427.png
-animals/nature	🐦	1f426.png
-animals/nature	🐤	1f424.png
-animals/nature	🦆	1f986.png
-animals/nature	🦅	1f985.png
-animals/nature	🦉	1f989.png
-animals/nature	🦇	1f987.png
-animals/nature	🐺	1f43a.png
-animals/nature	🐗	1f417.png
-animals/nature	🐴	1f434.png
-animals/nature	🦄	1f984.png
-animals/nature	🐝	1f41d.png
-animals/nature	🪲	1fab2.png
-animals/nature	🦋	1f98b.png
-animals/nature	🐌	1f40c.png
-animals/nature	🐞	1f41e.png
-animals/nature	🐜	1f41c.png
-animals/nature	🕷️	1f577.png
-animals/nature	🐢	1f422.png
-animals/nature	🐙	1f419.png
-food	🍏	1f34f.png
-food	🍎	1f34e.png
-food	🍐	1f350.png
-food	🍊	1f34a.png
-food	🍋	1f34b.png
-food	🍌	1f34c.png
-food	🍉	1f349.png
-food	🍇	1f347.png
-food	🍓	1f353.png
-food	🫐	1fad0.png
-food	🍈	1f348.png
-food	🍒	1f352.png
-food	🍑	1f351.png
-food	🥭	1f96d.png
-food	🍍	1f34d.png
-food	🥝	1f95d.png
-food	🍅	1f345.png
-food	🥑	1f951.png
-food	🍆	1f346.png
-food	🥕	1f955.png
-food	🌽	1f33d.png
-food	🌶️	1f336.png
-food	🫑	1fad1.png
-food	🥒	1f952.png
-food	🥬	1f96c.png
-food	🥦	1f966.png
-food	🧄	1f9c4.png
-food	🧅	1f9c5.png
-food	🍄	1f344.png
-food	🥜	1f95c.png
-activities	⚽	26bd.png
-activities	🏀	1f3c0.png
-activities	🏈	1f3c8.png
-activities	⚾	26be.png
-activities	🥎	1f94e.png
-activities	🎾	1f3be.png
-activities	🏐	1f3d0.png
-activities	🏉	1f3c9.png
-activities	🥏	1f94f.png
-activities	🎱	1f3b1.png
-activities	🪀	1fa80.png
-activities	🏓	1f3d3.png
-activities	🏸	1f3f8.png
-activities	🏒	1f3d2.png
-activities	🏑	1f3d1.png
-activities	🥍	1f94d.png
-activities	🏏	1f3cf.png
-activities	🪃	1fa83.png
-activities	🥅	1f945.png
-activities	⛳	26f3.png
-travel	🚗	1f697.png
-travel	🚕	1f695.png
-travel	🚙	1f699.png
-travel	🚌	1f68c.png
-travel	🚎	1f68e.png
-travel	🏎️	1f3ce.png
-travel	🚓	1f693.png
-travel	🚑	1f691.png
-travel	🚒	1f692.png
-travel	🚐	1f690.png
-travel	🛻	1f6fb.png
-travel	🚚	1f69a.png
-travel	🚛	1f69b.png
-travel	🚜	1f69c.png
-travel	🛵	1f6f5.png
-travel	🏍️	1f3cd.png
-travel	🛺	1f6fa.png
-travel	🚲	1f6b2.png
-travel	🛴	1f6f4.png
-travel	🚨	1f6a8.png
-travel	🚔	1f694.png
-travel	🚍	1f68d.png
-travel	🚘	1f698.png
-travel	🚖	1f696.png
-travel	✈️	2708.png
-objects	⌚	231a.png
-objects	📱	1f4f1.png
-objects	💻	1f4bb.png
-objects	⌨️	2328.png
-objects	🖥️	1f5a5.png
-objects	🖨️	1f5a8.png
-objects	🖱️	1f5b1.png
-objects	💽	1f4bd.png
-objects	💾	1f4be.png
-objects	💿	1f4bf.png
-objects	📷	1f4f7.png
-objects	📸	1f4f8.png
-objects	📹	1f4f9.png
-objects	🎥	1f3a5.png
-objects	📞	1f4de.png
-objects	☎️	260e.png
-objects	📺	1f4fa.png
-objects	📻	1f4fb.png
-objects	🎙️	1f399.png
-objects	⏰	23f0.png
-objects	⌛	231b.png
-objects	🔋	1f50b.png
-objects	🔌	1f50c.png
-objects	💡	1f4a1.png
-objects	🔦	1f526.png
-symbols	✅	2705.png
-symbols	❌	274c.png
-symbols	❗	2757.png
-symbols	❓	2753.png
-symbols	⚠️	26a0.png
-symbols	🚫	1f6ab.png
-symbols	⭕	2b55.png
-symbols	💯	1f4af.png
-symbols	🔥	1f525.png
-symbols	✨	2728.png
-symbols	⭐	2b50.png
-symbols	🌟	1f31f.png
-symbols	💥	1f4a5.png
-symbols	💫	1f4ab.png
-symbols	♻️	267b.png
+Smileys & Emotion	😀	1f600.png
+Smileys & Emotion	😃	1f603.png
+Smileys & Emotion	😄	1f604.png
+Smileys & Emotion	😁	1f601.png
+Smileys & Emotion	😆	1f606.png
+Smileys & Emotion	😅	1f605.png
+Smileys & Emotion	🤣	1f923.png
+Smileys & Emotion	😂	1f602.png
+Smileys & Emotion	🙂	1f642.png
+Smileys & Emotion	🙃	1f643.png
+Smileys & Emotion	🫠	1fae0.png
+Smileys & Emotion	😉	1f609.png
+Smileys & Emotion	😊	1f60a.png
+Smileys & Emotion	😇	1f607.png
+Smileys & Emotion	🥰	1f970.png
+Smileys & Emotion	😍	1f60d.png
+Smileys & Emotion	🤩	1f929.png
+Smileys & Emotion	😘	1f618.png
+Smileys & Emotion	😗	1f617.png
+Smileys & Emotion	☺️	263a.png
+Smileys & Emotion	😚	1f61a.png
+Smileys & Emotion	😙	1f619.png
+Smileys & Emotion	🥲	1f972.png
+Smileys & Emotion	😋	1f60b.png
+Smileys & Emotion	😛	1f61b.png
+Smileys & Emotion	😜	1f61c.png
+Smileys & Emotion	🤪	1f92a.png
+Smileys & Emotion	😝	1f61d.png
+Smileys & Emotion	🤑	1f911.png
+Smileys & Emotion	🤗	1f917.png
+Smileys & Emotion	🤭	1f92d.png
+Smileys & Emotion	🫢	1fae2.png
+Smileys & Emotion	🫣	1fae3.png
+Smileys & Emotion	🤫	1f92b.png
+Smileys & Emotion	🤔	1f914.png
+Smileys & Emotion	🫡	1fae1.png
+Smileys & Emotion	🤐	1f910.png
+Smileys & Emotion	🤨	1f928.png
+Smileys & Emotion	😐	1f610.png
+Smileys & Emotion	😑	1f611.png
+Smileys & Emotion	😶	1f636.png
+Smileys & Emotion	🫥	1fae5.png
+Smileys & Emotion	😶‍🌫️	1f636-200d-1f32b-fe0f.png
+Smileys & Emotion	😏	1f60f.png
+Smileys & Emotion	😒	1f612.png
+Smileys & Emotion	🙄	1f644.png
+Smileys & Emotion	😬	1f62c.png
+Smileys & Emotion	😮‍💨	1f62e-200d-1f4a8.png
+Smileys & Emotion	🤥	1f925.png
+Smileys & Emotion	🫨	1fae8.png
+Smileys & Emotion	🙂‍↔️	1f642-200d-2194-fe0f.png
+Smileys & Emotion	🙂‍↕️	1f642-200d-2195-fe0f.png
+Smileys & Emotion	😌	1f60c.png
+Smileys & Emotion	😔	1f614.png
+Smileys & Emotion	😪	1f62a.png
+Smileys & Emotion	🤤	1f924.png
+Smileys & Emotion	😴	1f634.png
+Smileys & Emotion	😷	1f637.png
+Smileys & Emotion	🤒	1f912.png
+Smileys & Emotion	🤕	1f915.png
+Smileys & Emotion	🤢	1f922.png
+Smileys & Emotion	🤮	1f92e.png
+Smileys & Emotion	🤧	1f927.png
+Smileys & Emotion	🥵	1f975.png
+Smileys & Emotion	🥶	1f976.png
+Smileys & Emotion	🥴	1f974.png
+Smileys & Emotion	😵	1f635.png
+Smileys & Emotion	😵‍💫	1f635-200d-1f4ab.png
+Smileys & Emotion	🤯	1f92f.png
+Smileys & Emotion	🤠	1f920.png
+Smileys & Emotion	🥳	1f973.png
+Smileys & Emotion	🥸	1f978.png
+Smileys & Emotion	😎	1f60e.png
+Smileys & Emotion	🤓	1f913.png
+Smileys & Emotion	🧐	1f9d0.png
+Smileys & Emotion	😕	1f615.png
+Smileys & Emotion	🫤	1fae4.png
+Smileys & Emotion	😟	1f61f.png
+Smileys & Emotion	🙁	1f641.png
+Smileys & Emotion	☹️	2639.png
+Smileys & Emotion	😮	1f62e.png
+Smileys & Emotion	😯	1f62f.png
+Smileys & Emotion	😲	1f632.png
+Smileys & Emotion	😳	1f633.png
+Smileys & Emotion	🥺	1f97a.png
+Smileys & Emotion	🥹	1f979.png
+Smileys & Emotion	😦	1f626.png
+Smileys & Emotion	😧	1f627.png
+Smileys & Emotion	😨	1f628.png
+Smileys & Emotion	😰	1f630.png
+Smileys & Emotion	😥	1f625.png
+Smileys & Emotion	😢	1f622.png
+Smileys & Emotion	😭	1f62d.png
+Smileys & Emotion	😱	1f631.png
+Smileys & Emotion	😖	1f616.png
+Smileys & Emotion	😣	1f623.png
+Smileys & Emotion	😞	1f61e.png
+Smileys & Emotion	😓	1f613.png
+Smileys & Emotion	😩	1f629.png
+Smileys & Emotion	😫	1f62b.png
+Smileys & Emotion	🥱	1f971.png
+Smileys & Emotion	😤	1f624.png
+Smileys & Emotion	😡	1f621.png
+Smileys & Emotion	😠	1f620.png
+Smileys & Emotion	🤬	1f92c.png
+Smileys & Emotion	😈	1f608.png
+Smileys & Emotion	👿	1f47f.png
+Smileys & Emotion	💀	1f480.png
+Smileys & Emotion	☠️	2620.png
+Smileys & Emotion	💩	1f4a9.png
+Smileys & Emotion	🤡	1f921.png
+Smileys & Emotion	👹	1f479.png
+Smileys & Emotion	👺	1f47a.png
+Smileys & Emotion	👻	1f47b.png
+Smileys & Emotion	👽	1f47d.png
+Smileys & Emotion	👾	1f47e.png
+Smileys & Emotion	🤖	1f916.png
+Smileys & Emotion	😺	1f63a.png
+Smileys & Emotion	😸	1f638.png
+Smileys & Emotion	😹	1f639.png
+Smileys & Emotion	😻	1f63b.png
+Smileys & Emotion	😼	1f63c.png
+Smileys & Emotion	😽	1f63d.png
+Smileys & Emotion	🙀	1f640.png
+Smileys & Emotion	😿	1f63f.png
+Smileys & Emotion	😾	1f63e.png
+Smileys & Emotion	🙈	1f648.png
+Smileys & Emotion	🙉	1f649.png
+Smileys & Emotion	🙊	1f64a.png
+Smileys & Emotion	💌	1f48c.png
+Smileys & Emotion	💘	1f498.png
+Smileys & Emotion	💝	1f49d.png
+Smileys & Emotion	💖	1f496.png
+Smileys & Emotion	💗	1f497.png
+Smileys & Emotion	💓	1f493.png
+Smileys & Emotion	💞	1f49e.png
+Smileys & Emotion	💕	1f495.png
+Smileys & Emotion	💟	1f49f.png
+Smileys & Emotion	❣️	2763.png
+Smileys & Emotion	💔	1f494.png
+Smileys & Emotion	❤️‍🔥	2764-fe0f-200d-1f525.png
+Smileys & Emotion	❤️‍🩹	2764-fe0f-200d-1fa79.png
+Smileys & Emotion	❤️	2764.png
+Smileys & Emotion	🩷	1fa77.png
+Smileys & Emotion	🧡	1f9e1.png
+Smileys & Emotion	💛	1f49b.png
+Smileys & Emotion	💚	1f49a.png
+Smileys & Emotion	💙	1f499.png
+Smileys & Emotion	🩵	1fa75.png
+Smileys & Emotion	💜	1f49c.png
+Smileys & Emotion	🤎	1f90e.png
+Smileys & Emotion	🖤	1f5a4.png
+Smileys & Emotion	🩶	1fa76.png
+Smileys & Emotion	🤍	1f90d.png
+Smileys & Emotion	💋	1f48b.png
+Smileys & Emotion	💯	1f4af.png
+Smileys & Emotion	💢	1f4a2.png
+Smileys & Emotion	💥	1f4a5.png
+Smileys & Emotion	💫	1f4ab.png
+Smileys & Emotion	💦	1f4a6.png
+Smileys & Emotion	💨	1f4a8.png
+Smileys & Emotion	🕳️	1f573.png
+Smileys & Emotion	💬	1f4ac.png
+Smileys & Emotion	🗨️	1f5e8.png
+Smileys & Emotion	🗯️	1f5ef.png
+Smileys & Emotion	💭	1f4ad.png
+Smileys & Emotion	💤	1f4a4.png
+People & Body	👋	1f44b.png
+People & Body	🤚	1f91a.png
+People & Body	🖐️	1f590.png
+People & Body	✋	270b.png
+People & Body	🖖	1f596.png
+People & Body	🫱	1faf1.png
+People & Body	🫲	1faf2.png
+People & Body	🫳	1faf3.png
+People & Body	🫴	1faf4.png
+People & Body	🫷	1faf7.png
+People & Body	🫸	1faf8.png
+People & Body	👌	1f44c.png
+People & Body	🤌	1f90c.png
+People & Body	🤏	1f90f.png
+People & Body	✌️	270c.png
+People & Body	🤞	1f91e.png
+People & Body	🫰	1faf0.png
+People & Body	🤟	1f91f.png
+People & Body	🤘	1f918.png
+People & Body	🤙	1f919.png
+People & Body	👈	1f448.png
+People & Body	👉	1f449.png
+People & Body	👆	1f446.png
+People & Body	🖕	1f595.png
+People & Body	👇	1f447.png
+People & Body	☝️	261d.png
+People & Body	🫵	1faf5.png
+People & Body	👍	1f44d.png
+People & Body	👎	1f44e.png
+People & Body	✊	270a.png
+People & Body	👊	1f44a.png
+People & Body	🤛	1f91b.png
+People & Body	🤜	1f91c.png
+People & Body	👏	1f44f.png
+People & Body	🙌	1f64c.png
+People & Body	🫶	1faf6.png
+People & Body	👐	1f450.png
+People & Body	🤲	1f932.png
+People & Body	🤝	1f91d.png
+People & Body	🙏	1f64f.png
+People & Body	✍️	270d.png
+People & Body	💅	1f485.png
+People & Body	🤳	1f933.png
+People & Body	💪	1f4aa.png
+People & Body	🦾	1f9be.png
+People & Body	🦿	1f9bf.png
+People & Body	🦵	1f9b5.png
+People & Body	🦶	1f9b6.png
+People & Body	👂	1f442.png
+People & Body	🦻	1f9bb.png
+People & Body	👃	1f443.png
+People & Body	🧠	1f9e0.png
+People & Body	🫀	1fac0.png
+People & Body	🫁	1fac1.png
+People & Body	🦷	1f9b7.png
+People & Body	🦴	1f9b4.png
+People & Body	👀	1f440.png
+People & Body	👁️	1f441.png
+People & Body	👅	1f445.png
+People & Body	👄	1f444.png
+People & Body	🫦	1fae6.png
+People & Body	👶	1f476.png
+People & Body	🧒	1f9d2.png
+People & Body	👦	1f466.png
+People & Body	👧	1f467.png
+People & Body	🧑	1f9d1.png
+People & Body	👱	1f471.png
+People & Body	👨	1f468.png
+People & Body	🧔	1f9d4.png
+People & Body	🧔‍♂️	1f9d4-200d-2642-fe0f.png
+People & Body	🧔‍♀️	1f9d4-200d-2640-fe0f.png
+People & Body	👨‍🦰	1f468-200d-1f9b0.png
+People & Body	👨‍🦱	1f468-200d-1f9b1.png
+People & Body	👨‍🦳	1f468-200d-1f9b3.png
+People & Body	👨‍🦲	1f468-200d-1f9b2.png
+People & Body	👩	1f469.png
+People & Body	👩‍🦰	1f469-200d-1f9b0.png
+People & Body	🧑‍🦰	1f9d1-200d-1f9b0.png
+People & Body	👩‍🦱	1f469-200d-1f9b1.png
+People & Body	🧑‍🦱	1f9d1-200d-1f9b1.png
+People & Body	👩‍🦳	1f469-200d-1f9b3.png
+People & Body	🧑‍🦳	1f9d1-200d-1f9b3.png
+People & Body	👩‍🦲	1f469-200d-1f9b2.png
+People & Body	🧑‍🦲	1f9d1-200d-1f9b2.png
+People & Body	👱‍♀️	1f471-200d-2640-fe0f.png
+People & Body	👱‍♂️	1f471-200d-2642-fe0f.png
+People & Body	🧓	1f9d3.png
+People & Body	👴	1f474.png
+People & Body	👵	1f475.png
+People & Body	🙍	1f64d.png
+People & Body	🙍‍♂️	1f64d-200d-2642-fe0f.png
+People & Body	🙍‍♀️	1f64d-200d-2640-fe0f.png
+People & Body	🙎	1f64e.png
+People & Body	🙎‍♂️	1f64e-200d-2642-fe0f.png
+People & Body	🙎‍♀️	1f64e-200d-2640-fe0f.png
+People & Body	🙅	1f645.png
+People & Body	🙅‍♂️	1f645-200d-2642-fe0f.png
+People & Body	🙅‍♀️	1f645-200d-2640-fe0f.png
+People & Body	🙆	1f646.png
+People & Body	🙆‍♂️	1f646-200d-2642-fe0f.png
+People & Body	🙆‍♀️	1f646-200d-2640-fe0f.png
+People & Body	💁	1f481.png
+People & Body	💁‍♂️	1f481-200d-2642-fe0f.png
+People & Body	💁‍♀️	1f481-200d-2640-fe0f.png
+People & Body	🙋	1f64b.png
+People & Body	🙋‍♂️	1f64b-200d-2642-fe0f.png
+People & Body	🙋‍♀️	1f64b-200d-2640-fe0f.png
+People & Body	🧏	1f9cf.png
+People & Body	🧏‍♂️	1f9cf-200d-2642-fe0f.png
+People & Body	🧏‍♀️	1f9cf-200d-2640-fe0f.png
+People & Body	🙇	1f647.png
+People & Body	🙇‍♂️	1f647-200d-2642-fe0f.png
+People & Body	🙇‍♀️	1f647-200d-2640-fe0f.png
+People & Body	🤦	1f926.png
+People & Body	🤦‍♂️	1f926-200d-2642-fe0f.png
+People & Body	🤦‍♀️	1f926-200d-2640-fe0f.png
+People & Body	🤷	1f937.png
+People & Body	🤷‍♂️	1f937-200d-2642-fe0f.png
+People & Body	🤷‍♀️	1f937-200d-2640-fe0f.png
+People & Body	🧑‍⚕️	1f9d1-200d-2695-fe0f.png
+People & Body	👨‍⚕️	1f468-200d-2695-fe0f.png
+People & Body	👩‍⚕️	1f469-200d-2695-fe0f.png
+People & Body	🧑‍🎓	1f9d1-200d-1f393.png
+People & Body	👨‍🎓	1f468-200d-1f393.png
+People & Body	👩‍🎓	1f469-200d-1f393.png
+People & Body	🧑‍🏫	1f9d1-200d-1f3eb.png
+People & Body	👨‍🏫	1f468-200d-1f3eb.png
+People & Body	👩‍🏫	1f469-200d-1f3eb.png
+People & Body	🧑‍⚖️	1f9d1-200d-2696-fe0f.png
+People & Body	👨‍⚖️	1f468-200d-2696-fe0f.png
+People & Body	👩‍⚖️	1f469-200d-2696-fe0f.png
+People & Body	🧑‍🌾	1f9d1-200d-1f33e.png
+People & Body	👨‍🌾	1f468-200d-1f33e.png
+People & Body	👩‍🌾	1f469-200d-1f33e.png
+People & Body	🧑‍🍳	1f9d1-200d-1f373.png
+People & Body	👨‍🍳	1f468-200d-1f373.png
+People & Body	👩‍🍳	1f469-200d-1f373.png
+People & Body	🧑‍🔧	1f9d1-200d-1f527.png
+People & Body	👨‍🔧	1f468-200d-1f527.png
+People & Body	👩‍🔧	1f469-200d-1f527.png
+People & Body	🧑‍🏭	1f9d1-200d-1f3ed.png
+People & Body	👨‍🏭	1f468-200d-1f3ed.png
+People & Body	👩‍🏭	1f469-200d-1f3ed.png
+People & Body	🧑‍💼	1f9d1-200d-1f4bc.png
+People & Body	👨‍💼	1f468-200d-1f4bc.png
+People & Body	👩‍💼	1f469-200d-1f4bc.png
+People & Body	🧑‍🔬	1f9d1-200d-1f52c.png
+People & Body	👨‍🔬	1f468-200d-1f52c.png
+People & Body	👩‍🔬	1f469-200d-1f52c.png
+People & Body	🧑‍💻	1f9d1-200d-1f4bb.png
+People & Body	👨‍💻	1f468-200d-1f4bb.png
+People & Body	👩‍💻	1f469-200d-1f4bb.png
+People & Body	🧑‍🎤	1f9d1-200d-1f3a4.png
+People & Body	👨‍🎤	1f468-200d-1f3a4.png
+People & Body	👩‍🎤	1f469-200d-1f3a4.png
+People & Body	🧑‍🎨	1f9d1-200d-1f3a8.png
+People & Body	👨‍🎨	1f468-200d-1f3a8.png
+People & Body	👩‍🎨	1f469-200d-1f3a8.png
+People & Body	🧑‍✈️	1f9d1-200d-2708-fe0f.png
+People & Body	👨‍✈️	1f468-200d-2708-fe0f.png
+People & Body	👩‍✈️	1f469-200d-2708-fe0f.png
+People & Body	🧑‍🚀	1f9d1-200d-1f680.png
+People & Body	👨‍🚀	1f468-200d-1f680.png
+People & Body	👩‍🚀	1f469-200d-1f680.png
+People & Body	🧑‍🚒	1f9d1-200d-1f692.png
+People & Body	👨‍🚒	1f468-200d-1f692.png
+People & Body	👩‍🚒	1f469-200d-1f692.png
+People & Body	👮	1f46e.png
+People & Body	👮‍♂️	1f46e-200d-2642-fe0f.png
+People & Body	👮‍♀️	1f46e-200d-2640-fe0f.png
+People & Body	🕵️	1f575.png
+People & Body	🕵️‍♂️	1f575-fe0f-200d-2642-fe0f.png
+People & Body	🕵️‍♀️	1f575-fe0f-200d-2640-fe0f.png
+People & Body	💂	1f482.png
+People & Body	💂‍♂️	1f482-200d-2642-fe0f.png
+People & Body	💂‍♀️	1f482-200d-2640-fe0f.png
+People & Body	🥷	1f977.png
+People & Body	👷	1f477.png
+People & Body	👷‍♂️	1f477-200d-2642-fe0f.png
+People & Body	👷‍♀️	1f477-200d-2640-fe0f.png
+People & Body	🫅	1fac5.png
+People & Body	🤴	1f934.png
+People & Body	👸	1f478.png
+People & Body	👳	1f473.png
+People & Body	👳‍♂️	1f473-200d-2642-fe0f.png
+People & Body	👳‍♀️	1f473-200d-2640-fe0f.png
+People & Body	👲	1f472.png
+People & Body	🧕	1f9d5.png
+People & Body	🤵	1f935.png
+People & Body	🤵‍♂️	1f935-200d-2642-fe0f.png
+People & Body	🤵‍♀️	1f935-200d-2640-fe0f.png
+People & Body	👰	1f470.png
+People & Body	👰‍♂️	1f470-200d-2642-fe0f.png
+People & Body	👰‍♀️	1f470-200d-2640-fe0f.png
+People & Body	🤰	1f930.png
+People & Body	🫃	1fac3.png
+People & Body	🫄	1fac4.png
+People & Body	🤱	1f931.png
+People & Body	👩‍🍼	1f469-200d-1f37c.png
+People & Body	👨‍🍼	1f468-200d-1f37c.png
+People & Body	🧑‍🍼	1f9d1-200d-1f37c.png
+People & Body	👼	1f47c.png
+People & Body	🎅	1f385.png
+People & Body	🤶	1f936.png
+People & Body	🧑‍🎄	1f9d1-200d-1f384.png
+People & Body	🦸	1f9b8.png
+People & Body	🦸‍♂️	1f9b8-200d-2642-fe0f.png
+People & Body	🦸‍♀️	1f9b8-200d-2640-fe0f.png
+People & Body	🦹	1f9b9.png
+People & Body	🦹‍♂️	1f9b9-200d-2642-fe0f.png
+People & Body	🦹‍♀️	1f9b9-200d-2640-fe0f.png
+People & Body	🧙	1f9d9.png
+People & Body	🧙‍♂️	1f9d9-200d-2642-fe0f.png
+People & Body	🧙‍♀️	1f9d9-200d-2640-fe0f.png
+People & Body	🧚	1f9da.png
+People & Body	🧚‍♂️	1f9da-200d-2642-fe0f.png
+People & Body	🧚‍♀️	1f9da-200d-2640-fe0f.png
+People & Body	🧛	1f9db.png
+People & Body	🧛‍♂️	1f9db-200d-2642-fe0f.png
+People & Body	🧛‍♀️	1f9db-200d-2640-fe0f.png
+People & Body	🧜	1f9dc.png
+People & Body	🧜‍♂️	1f9dc-200d-2642-fe0f.png
+People & Body	🧜‍♀️	1f9dc-200d-2640-fe0f.png
+People & Body	🧝	1f9dd.png
+People & Body	🧝‍♂️	1f9dd-200d-2642-fe0f.png
+People & Body	🧝‍♀️	1f9dd-200d-2640-fe0f.png
+People & Body	🧞	1f9de.png
+People & Body	🧞‍♂️	1f9de-200d-2642-fe0f.png
+People & Body	🧞‍♀️	1f9de-200d-2640-fe0f.png
+People & Body	🧟	1f9df.png
+People & Body	🧟‍♂️	1f9df-200d-2642-fe0f.png
+People & Body	🧟‍♀️	1f9df-200d-2640-fe0f.png
+People & Body	🧌	1f9cc.png
+People & Body	💆	1f486.png
+People & Body	💆‍♂️	1f486-200d-2642-fe0f.png
+People & Body	💆‍♀️	1f486-200d-2640-fe0f.png
+People & Body	💇	1f487.png
+People & Body	💇‍♂️	1f487-200d-2642-fe0f.png
+People & Body	💇‍♀️	1f487-200d-2640-fe0f.png
+People & Body	🚶	1f6b6.png
+People & Body	🚶‍♂️	1f6b6-200d-2642-fe0f.png
+People & Body	🚶‍♀️	1f6b6-200d-2640-fe0f.png
+People & Body	🚶‍➡️	1f6b6-200d-27a1-fe0f.png
+People & Body	🚶‍♀️‍➡️	1f6b6-200d-2640-fe0f-200d-27a1-fe0f.png
+People & Body	🚶‍♂️‍➡️	1f6b6-200d-2642-fe0f-200d-27a1-fe0f.png
+People & Body	🧍	1f9cd.png
+People & Body	🧍‍♂️	1f9cd-200d-2642-fe0f.png
+People & Body	🧍‍♀️	1f9cd-200d-2640-fe0f.png
+People & Body	🧎	1f9ce.png
+People & Body	🧎‍♂️	1f9ce-200d-2642-fe0f.png
+People & Body	🧎‍♀️	1f9ce-200d-2640-fe0f.png
+People & Body	🧎‍➡️	1f9ce-200d-27a1-fe0f.png
+People & Body	🧎‍♀️‍➡️	1f9ce-200d-2640-fe0f-200d-27a1-fe0f.png
+People & Body	🧎‍♂️‍➡️	1f9ce-200d-2642-fe0f-200d-27a1-fe0f.png
+People & Body	🧑‍🦯	1f9d1-200d-1f9af.png
+People & Body	🧑‍🦯‍➡️	1f9d1-200d-1f9af-200d-27a1-fe0f.png
+People & Body	👨‍🦯	1f468-200d-1f9af.png
+People & Body	👨‍🦯‍➡️	1f468-200d-1f9af-200d-27a1-fe0f.png
+People & Body	👩‍🦯	1f469-200d-1f9af.png
+People & Body	👩‍🦯‍➡️	1f469-200d-1f9af-200d-27a1-fe0f.png
+People & Body	🧑‍🦼	1f9d1-200d-1f9bc.png
+People & Body	🧑‍🦼‍➡️	1f9d1-200d-1f9bc-200d-27a1-fe0f.png
+People & Body	👨‍🦼	1f468-200d-1f9bc.png
+People & Body	👨‍🦼‍➡️	1f468-200d-1f9bc-200d-27a1-fe0f.png
+People & Body	👩‍🦼	1f469-200d-1f9bc.png
+People & Body	👩‍🦼‍➡️	1f469-200d-1f9bc-200d-27a1-fe0f.png
+People & Body	🧑‍🦽	1f9d1-200d-1f9bd.png
+People & Body	🧑‍🦽‍➡️	1f9d1-200d-1f9bd-200d-27a1-fe0f.png
+People & Body	👨‍🦽	1f468-200d-1f9bd.png
+People & Body	👨‍🦽‍➡️	1f468-200d-1f9bd-200d-27a1-fe0f.png
+People & Body	👩‍🦽	1f469-200d-1f9bd.png
+People & Body	👩‍🦽‍➡️	1f469-200d-1f9bd-200d-27a1-fe0f.png
+People & Body	🏃	1f3c3.png
+People & Body	🏃‍♂️	1f3c3-200d-2642-fe0f.png
+People & Body	🏃‍♀️	1f3c3-200d-2640-fe0f.png
+People & Body	🏃‍➡️	1f3c3-200d-27a1-fe0f.png
+People & Body	🏃‍♀️‍➡️	1f3c3-200d-2640-fe0f-200d-27a1-fe0f.png
+People & Body	🏃‍♂️‍➡️	1f3c3-200d-2642-fe0f-200d-27a1-fe0f.png
+People & Body	💃	1f483.png
+People & Body	🕺	1f57a.png
+People & Body	🕴️	1f574.png
+People & Body	👯	1f46f.png
+People & Body	👯‍♂️	1f46f-200d-2642-fe0f.png
+People & Body	👯‍♀️	1f46f-200d-2640-fe0f.png
+People & Body	🧖	1f9d6.png
+People & Body	🧖‍♂️	1f9d6-200d-2642-fe0f.png
+People & Body	🧖‍♀️	1f9d6-200d-2640-fe0f.png
+People & Body	🧗	1f9d7.png
+People & Body	🧗‍♂️	1f9d7-200d-2642-fe0f.png
+People & Body	🧗‍♀️	1f9d7-200d-2640-fe0f.png
+People & Body	🤺	1f93a.png
+People & Body	🏇	1f3c7.png
+People & Body	⛷️	26f7.png
+People & Body	🏂	1f3c2.png
+People & Body	🏌️	1f3cc.png
+People & Body	🏌️‍♂️	1f3cc-fe0f-200d-2642-fe0f.png
+People & Body	🏌️‍♀️	1f3cc-fe0f-200d-2640-fe0f.png
+People & Body	🏄	1f3c4.png
+People & Body	🏄‍♂️	1f3c4-200d-2642-fe0f.png
+People & Body	🏄‍♀️	1f3c4-200d-2640-fe0f.png
+People & Body	🚣	1f6a3.png
+People & Body	🚣‍♂️	1f6a3-200d-2642-fe0f.png
+People & Body	🚣‍♀️	1f6a3-200d-2640-fe0f.png
+People & Body	🏊	1f3ca.png
+People & Body	🏊‍♂️	1f3ca-200d-2642-fe0f.png
+People & Body	🏊‍♀️	1f3ca-200d-2640-fe0f.png
+People & Body	⛹️	26f9.png
+People & Body	⛹️‍♂️	26f9-fe0f-200d-2642-fe0f.png
+People & Body	⛹️‍♀️	26f9-fe0f-200d-2640-fe0f.png
+People & Body	🏋️	1f3cb.png
+People & Body	🏋️‍♂️	1f3cb-fe0f-200d-2642-fe0f.png
+People & Body	🏋️‍♀️	1f3cb-fe0f-200d-2640-fe0f.png
+People & Body	🚴	1f6b4.png
+People & Body	🚴‍♂️	1f6b4-200d-2642-fe0f.png
+People & Body	🚴‍♀️	1f6b4-200d-2640-fe0f.png
+People & Body	🚵	1f6b5.png
+People & Body	🚵‍♂️	1f6b5-200d-2642-fe0f.png
+People & Body	🚵‍♀️	1f6b5-200d-2640-fe0f.png
+People & Body	🤸	1f938.png
+People & Body	🤸‍♂️	1f938-200d-2642-fe0f.png
+People & Body	🤸‍♀️	1f938-200d-2640-fe0f.png
+People & Body	🤼	1f93c.png
+People & Body	🤼‍♂️	1f93c-200d-2642-fe0f.png
+People & Body	🤼‍♀️	1f93c-200d-2640-fe0f.png
+People & Body	🤽	1f93d.png
+People & Body	🤽‍♂️	1f93d-200d-2642-fe0f.png
+People & Body	🤽‍♀️	1f93d-200d-2640-fe0f.png
+People & Body	🤾	1f93e.png
+People & Body	🤾‍♂️	1f93e-200d-2642-fe0f.png
+People & Body	🤾‍♀️	1f93e-200d-2640-fe0f.png
+People & Body	🤹	1f939.png
+People & Body	🤹‍♂️	1f939-200d-2642-fe0f.png
+People & Body	🤹‍♀️	1f939-200d-2640-fe0f.png
+People & Body	🧘	1f9d8.png
+People & Body	🧘‍♂️	1f9d8-200d-2642-fe0f.png
+People & Body	🧘‍♀️	1f9d8-200d-2640-fe0f.png
+People & Body	🛀	1f6c0.png
+People & Body	🛌	1f6cc.png
+People & Body	🧑‍🤝‍🧑	1f9d1-200d-1f91d-200d-1f9d1.png
+People & Body	👭	1f46d.png
+People & Body	👫	1f46b.png
+People & Body	👬	1f46c.png
+People & Body	💏	1f48f.png
+People & Body	👩‍❤️‍💋‍👨	1f469-200d-2764-fe0f-200d-1f48b-200d-1f468.png
+People & Body	👨‍❤️‍💋‍👨	1f468-200d-2764-fe0f-200d-1f48b-200d-1f468.png
+People & Body	👩‍❤️‍💋‍👩	1f469-200d-2764-fe0f-200d-1f48b-200d-1f469.png
+People & Body	💑	1f491.png
+People & Body	👩‍❤️‍👨	1f469-200d-2764-fe0f-200d-1f468.png
+People & Body	👨‍❤️‍👨	1f468-200d-2764-fe0f-200d-1f468.png
+People & Body	👩‍❤️‍👩	1f469-200d-2764-fe0f-200d-1f469.png
+People & Body	👨‍👩‍👦	1f468-200d-1f469-200d-1f466.png
+People & Body	👨‍👩‍👧	1f468-200d-1f469-200d-1f467.png
+People & Body	👨‍👩‍👧‍👦	1f468-200d-1f469-200d-1f467-200d-1f466.png
+People & Body	👨‍👩‍👦‍👦	1f468-200d-1f469-200d-1f466-200d-1f466.png
+People & Body	👨‍👩‍👧‍👧	1f468-200d-1f469-200d-1f467-200d-1f467.png
+People & Body	👨‍👨‍👦	1f468-200d-1f468-200d-1f466.png
+People & Body	👨‍👨‍👧	1f468-200d-1f468-200d-1f467.png
+People & Body	👨‍👨‍👧‍👦	1f468-200d-1f468-200d-1f467-200d-1f466.png
+People & Body	👨‍👨‍👦‍👦	1f468-200d-1f468-200d-1f466-200d-1f466.png
+People & Body	👨‍👨‍👧‍👧	1f468-200d-1f468-200d-1f467-200d-1f467.png
+People & Body	👩‍👩‍👦	1f469-200d-1f469-200d-1f466.png
+People & Body	👩‍👩‍👧	1f469-200d-1f469-200d-1f467.png
+People & Body	👩‍👩‍👧‍👦	1f469-200d-1f469-200d-1f467-200d-1f466.png
+People & Body	👩‍👩‍👦‍👦	1f469-200d-1f469-200d-1f466-200d-1f466.png
+People & Body	👩‍👩‍👧‍👧	1f469-200d-1f469-200d-1f467-200d-1f467.png
+People & Body	👨‍👦	1f468-200d-1f466.png
+People & Body	👨‍👦‍👦	1f468-200d-1f466-200d-1f466.png
+People & Body	👨‍👧	1f468-200d-1f467.png
+People & Body	👨‍👧‍👦	1f468-200d-1f467-200d-1f466.png
+People & Body	👨‍👧‍👧	1f468-200d-1f467-200d-1f467.png
+People & Body	👩‍👦	1f469-200d-1f466.png
+People & Body	👩‍👦‍👦	1f469-200d-1f466-200d-1f466.png
+People & Body	👩‍👧	1f469-200d-1f467.png
+People & Body	👩‍👧‍👦	1f469-200d-1f467-200d-1f466.png
+People & Body	👩‍👧‍👧	1f469-200d-1f467-200d-1f467.png
+People & Body	🗣️	1f5e3.png
+People & Body	👤	1f464.png
+People & Body	👥	1f465.png
+People & Body	🫂	1fac2.png
+People & Body	👪	1f46a.png
+People & Body	🧑‍🧑‍🧒	1f9d1-200d-1f9d1-200d-1f9d2.png
+People & Body	🧑‍🧑‍🧒‍🧒	1f9d1-200d-1f9d1-200d-1f9d2-200d-1f9d2.png
+People & Body	🧑‍🧒	1f9d1-200d-1f9d2.png
+People & Body	🧑‍🧒‍🧒	1f9d1-200d-1f9d2-200d-1f9d2.png
+People & Body	👣	1f463.png
+Animals & Nature	🐵	1f435.png
+Animals & Nature	🐒	1f412.png
+Animals & Nature	🦍	1f98d.png
+Animals & Nature	🦧	1f9a7.png
+Animals & Nature	🐶	1f436.png
+Animals & Nature	🐕	1f415.png
+Animals & Nature	🦮	1f9ae.png
+Animals & Nature	🐕‍🦺	1f415-200d-1f9ba.png
+Animals & Nature	🐩	1f429.png
+Animals & Nature	🐺	1f43a.png
+Animals & Nature	🦊	1f98a.png
+Animals & Nature	🦝	1f99d.png
+Animals & Nature	🐱	1f431.png
+Animals & Nature	🐈	1f408.png
+Animals & Nature	🐈‍⬛	1f408-200d-2b1b.png
+Animals & Nature	🦁	1f981.png
+Animals & Nature	🐯	1f42f.png
+Animals & Nature	🐅	1f405.png
+Animals & Nature	🐆	1f406.png
+Animals & Nature	🐴	1f434.png
+Animals & Nature	🫎	1face.png
+Animals & Nature	🫏	1facf.png
+Animals & Nature	🐎	1f40e.png
+Animals & Nature	🦄	1f984.png
+Animals & Nature	🦓	1f993.png
+Animals & Nature	🦌	1f98c.png
+Animals & Nature	🦬	1f9ac.png
+Animals & Nature	🐮	1f42e.png
+Animals & Nature	🐂	1f402.png
+Animals & Nature	🐃	1f403.png
+Animals & Nature	🐄	1f404.png
+Animals & Nature	🐷	1f437.png
+Animals & Nature	🐖	1f416.png
+Animals & Nature	🐗	1f417.png
+Animals & Nature	🐽	1f43d.png
+Animals & Nature	🐏	1f40f.png
+Animals & Nature	🐑	1f411.png
+Animals & Nature	🐐	1f410.png
+Animals & Nature	🐪	1f42a.png
+Animals & Nature	🐫	1f42b.png
+Animals & Nature	🦙	1f999.png
+Animals & Nature	🦒	1f992.png
+Animals & Nature	🐘	1f418.png
+Animals & Nature	🦣	1f9a3.png
+Animals & Nature	🦏	1f98f.png
+Animals & Nature	🦛	1f99b.png
+Animals & Nature	🐭	1f42d.png
+Animals & Nature	🐁	1f401.png
+Animals & Nature	🐀	1f400.png
+Animals & Nature	🐹	1f439.png
+Animals & Nature	🐰	1f430.png
+Animals & Nature	🐇	1f407.png
+Animals & Nature	🐿️	1f43f.png
+Animals & Nature	🦫	1f9ab.png
+Animals & Nature	🦔	1f994.png
+Animals & Nature	🦇	1f987.png
+Animals & Nature	🐻	1f43b.png
+Animals & Nature	🐻‍❄️	1f43b-200d-2744-fe0f.png
+Animals & Nature	🐨	1f428.png
+Animals & Nature	🐼	1f43c.png
+Animals & Nature	🦥	1f9a5.png
+Animals & Nature	🦦	1f9a6.png
+Animals & Nature	🦨	1f9a8.png
+Animals & Nature	🦘	1f998.png
+Animals & Nature	🦡	1f9a1.png
+Animals & Nature	🐾	1f43e.png
+Animals & Nature	🦃	1f983.png
+Animals & Nature	🐔	1f414.png
+Animals & Nature	🐓	1f413.png
+Animals & Nature	🐣	1f423.png
+Animals & Nature	🐤	1f424.png
+Animals & Nature	🐥	1f425.png
+Animals & Nature	🐦	1f426.png
+Animals & Nature	🐧	1f427.png
+Animals & Nature	🕊️	1f54a.png
+Animals & Nature	🦅	1f985.png
+Animals & Nature	🦆	1f986.png
+Animals & Nature	🦢	1f9a2.png
+Animals & Nature	🦉	1f989.png
+Animals & Nature	🦤	1f9a4.png
+Animals & Nature	🪶	1fab6.png
+Animals & Nature	🦩	1f9a9.png
+Animals & Nature	🦚	1f99a.png
+Animals & Nature	🦜	1f99c.png
+Animals & Nature	🪽	1fabd.png
+Animals & Nature	🐦‍⬛	1f426-200d-2b1b.png
+Animals & Nature	🪿	1fabf.png
+Animals & Nature	🐦‍🔥	1f426-200d-1f525.png
+Animals & Nature	🐸	1f438.png
+Animals & Nature	🐊	1f40a.png
+Animals & Nature	🐢	1f422.png
+Animals & Nature	🦎	1f98e.png
+Animals & Nature	🐍	1f40d.png
+Animals & Nature	🐲	1f432.png
+Animals & Nature	🐉	1f409.png
+Animals & Nature	🦕	1f995.png
+Animals & Nature	🦖	1f996.png
+Animals & Nature	🐳	1f433.png
+Animals & Nature	🐋	1f40b.png
+Animals & Nature	🐬	1f42c.png
+Animals & Nature	🦭	1f9ad.png
+Animals & Nature	🐟	1f41f.png
+Animals & Nature	🐠	1f420.png
+Animals & Nature	🐡	1f421.png
+Animals & Nature	🦈	1f988.png
+Animals & Nature	🐙	1f419.png
+Animals & Nature	🐚	1f41a.png
+Animals & Nature	🪸	1fab8.png
+Animals & Nature	🪼	1fabc.png
+Animals & Nature	🐌	1f40c.png
+Animals & Nature	🦋	1f98b.png
+Animals & Nature	🐛	1f41b.png
+Animals & Nature	🐜	1f41c.png
+Animals & Nature	🐝	1f41d.png
+Animals & Nature	🪲	1fab2.png
+Animals & Nature	🐞	1f41e.png
+Animals & Nature	🦗	1f997.png
+Animals & Nature	🪳	1fab3.png
+Animals & Nature	🕷️	1f577.png
+Animals & Nature	🕸️	1f578.png
+Animals & Nature	🦂	1f982.png
+Animals & Nature	🦟	1f99f.png
+Animals & Nature	🪰	1fab0.png
+Animals & Nature	🪱	1fab1.png
+Animals & Nature	🦠	1f9a0.png
+Animals & Nature	💐	1f490.png
+Animals & Nature	🌸	1f338.png
+Animals & Nature	💮	1f4ae.png
+Animals & Nature	🪷	1fab7.png
+Animals & Nature	🏵️	1f3f5.png
+Animals & Nature	🌹	1f339.png
+Animals & Nature	🥀	1f940.png
+Animals & Nature	🌺	1f33a.png
+Animals & Nature	🌻	1f33b.png
+Animals & Nature	🌼	1f33c.png
+Animals & Nature	🌷	1f337.png
+Animals & Nature	🪻	1fabb.png
+Animals & Nature	🌱	1f331.png
+Animals & Nature	🪴	1fab4.png
+Animals & Nature	🌲	1f332.png
+Animals & Nature	🌳	1f333.png
+Animals & Nature	🌴	1f334.png
+Animals & Nature	🌵	1f335.png
+Animals & Nature	🌾	1f33e.png
+Animals & Nature	🌿	1f33f.png
+Animals & Nature	☘️	2618.png
+Animals & Nature	🍀	1f340.png
+Animals & Nature	🍁	1f341.png
+Animals & Nature	🍂	1f342.png
+Animals & Nature	🍃	1f343.png
+Animals & Nature	🪹	1fab9.png
+Animals & Nature	🪺	1faba.png
+Animals & Nature	🍄	1f344.png
+Food & Drink	🍇	1f347.png
+Food & Drink	🍈	1f348.png
+Food & Drink	🍉	1f349.png
+Food & Drink	🍊	1f34a.png
+Food & Drink	🍋	1f34b.png
+Food & Drink	🍋‍🟩	1f34b-200d-1f7e9.png
+Food & Drink	🍌	1f34c.png
+Food & Drink	🍍	1f34d.png
+Food & Drink	🥭	1f96d.png
+Food & Drink	🍎	1f34e.png
+Food & Drink	🍏	1f34f.png
+Food & Drink	🍐	1f350.png
+Food & Drink	🍑	1f351.png
+Food & Drink	🍒	1f352.png
+Food & Drink	🍓	1f353.png
+Food & Drink	🫐	1fad0.png
+Food & Drink	🥝	1f95d.png
+Food & Drink	🍅	1f345.png
+Food & Drink	🫒	1fad2.png
+Food & Drink	🥥	1f965.png
+Food & Drink	🥑	1f951.png
+Food & Drink	🍆	1f346.png
+Food & Drink	🥔	1f954.png
+Food & Drink	🥕	1f955.png
+Food & Drink	🌽	1f33d.png
+Food & Drink	🌶️	1f336.png
+Food & Drink	🫑	1fad1.png
+Food & Drink	🥒	1f952.png
+Food & Drink	🥬	1f96c.png
+Food & Drink	🥦	1f966.png
+Food & Drink	🧄	1f9c4.png
+Food & Drink	🧅	1f9c5.png
+Food & Drink	🥜	1f95c.png
+Food & Drink	🫘	1fad8.png
+Food & Drink	🌰	1f330.png
+Food & Drink	🫚	1fada.png
+Food & Drink	🫛	1fadb.png
+Food & Drink	🍄‍🟫	1f344-200d-1f7eb.png
+Food & Drink	🍞	1f35e.png
+Food & Drink	🥐	1f950.png
+Food & Drink	🥖	1f956.png
+Food & Drink	🫓	1fad3.png
+Food & Drink	🥨	1f968.png
+Food & Drink	🥯	1f96f.png
+Food & Drink	🥞	1f95e.png
+Food & Drink	🧇	1f9c7.png
+Food & Drink	🧀	1f9c0.png
+Food & Drink	🍖	1f356.png
+Food & Drink	🍗	1f357.png
+Food & Drink	🥩	1f969.png
+Food & Drink	🥓	1f953.png
+Food & Drink	🍔	1f354.png
+Food & Drink	🍟	1f35f.png
+Food & Drink	🍕	1f355.png
+Food & Drink	🌭	1f32d.png
+Food & Drink	🥪	1f96a.png
+Food & Drink	🌮	1f32e.png
+Food & Drink	🌯	1f32f.png
+Food & Drink	🫔	1fad4.png
+Food & Drink	🥙	1f959.png
+Food & Drink	🧆	1f9c6.png
+Food & Drink	🥚	1f95a.png
+Food & Drink	🍳	1f373.png
+Food & Drink	🥘	1f958.png
+Food & Drink	🍲	1f372.png
+Food & Drink	🫕	1fad5.png
+Food & Drink	🥣	1f963.png
+Food & Drink	🥗	1f957.png
+Food & Drink	🍿	1f37f.png
+Food & Drink	🧈	1f9c8.png
+Food & Drink	🧂	1f9c2.png
+Food & Drink	🥫	1f96b.png
+Food & Drink	🍱	1f371.png
+Food & Drink	🍘	1f358.png
+Food & Drink	🍙	1f359.png
+Food & Drink	🍚	1f35a.png
+Food & Drink	🍛	1f35b.png
+Food & Drink	🍜	1f35c.png
+Food & Drink	🍝	1f35d.png
+Food & Drink	🍠	1f360.png
+Food & Drink	🍢	1f362.png
+Food & Drink	🍣	1f363.png
+Food & Drink	🍤	1f364.png
+Food & Drink	🍥	1f365.png
+Food & Drink	🥮	1f96e.png
+Food & Drink	🍡	1f361.png
+Food & Drink	🥟	1f95f.png
+Food & Drink	🥠	1f960.png
+Food & Drink	🥡	1f961.png
+Food & Drink	🦀	1f980.png
+Food & Drink	🦞	1f99e.png
+Food & Drink	🦐	1f990.png
+Food & Drink	🦑	1f991.png
+Food & Drink	🦪	1f9aa.png
+Food & Drink	🍦	1f366.png
+Food & Drink	🍧	1f367.png
+Food & Drink	🍨	1f368.png
+Food & Drink	🍩	1f369.png
+Food & Drink	🍪	1f36a.png
+Food & Drink	🎂	1f382.png
+Food & Drink	🍰	1f370.png
+Food & Drink	🧁	1f9c1.png
+Food & Drink	🥧	1f967.png
+Food & Drink	🍫	1f36b.png
+Food & Drink	🍬	1f36c.png
+Food & Drink	🍭	1f36d.png
+Food & Drink	🍮	1f36e.png
+Food & Drink	🍯	1f36f.png
+Food & Drink	🍼	1f37c.png
+Food & Drink	🥛	1f95b.png
+Food & Drink	☕	2615.png
+Food & Drink	🫖	1fad6.png
+Food & Drink	🍵	1f375.png
+Food & Drink	🍶	1f376.png
+Food & Drink	🍾	1f37e.png
+Food & Drink	🍷	1f377.png
+Food & Drink	🍸	1f378.png
+Food & Drink	🍹	1f379.png
+Food & Drink	🍺	1f37a.png
+Food & Drink	🍻	1f37b.png
+Food & Drink	🥂	1f942.png
+Food & Drink	🥃	1f943.png
+Food & Drink	🫗	1fad7.png
+Food & Drink	🥤	1f964.png
+Food & Drink	🧋	1f9cb.png
+Food & Drink	🧃	1f9c3.png
+Food & Drink	🧉	1f9c9.png
+Food & Drink	🧊	1f9ca.png
+Food & Drink	🥢	1f962.png
+Food & Drink	🍽️	1f37d.png
+Food & Drink	🍴	1f374.png
+Food & Drink	🥄	1f944.png
+Food & Drink	🔪	1f52a.png
+Food & Drink	🫙	1fad9.png
+Food & Drink	🏺	1f3fa.png
+Travel & Places	🌍	1f30d.png
+Travel & Places	🌎	1f30e.png
+Travel & Places	🌏	1f30f.png
+Travel & Places	🌐	1f310.png
+Travel & Places	🗺️	1f5fa.png
+Travel & Places	🗾	1f5fe.png
+Travel & Places	🧭	1f9ed.png
+Travel & Places	🏔️	1f3d4.png
+Travel & Places	⛰️	26f0.png
+Travel & Places	🌋	1f30b.png
+Travel & Places	🗻	1f5fb.png
+Travel & Places	🏕️	1f3d5.png
+Travel & Places	🏖️	1f3d6.png
+Travel & Places	🏜️	1f3dc.png
+Travel & Places	🏝️	1f3dd.png
+Travel & Places	🏞️	1f3de.png
+Travel & Places	🏟️	1f3df.png
+Travel & Places	🏛️	1f3db.png
+Travel & Places	🏗️	1f3d7.png
+Travel & Places	🧱	1f9f1.png
+Travel & Places	🪨	1faa8.png
+Travel & Places	🪵	1fab5.png
+Travel & Places	🛖	1f6d6.png
+Travel & Places	🏘️	1f3d8.png
+Travel & Places	🏚️	1f3da.png
+Travel & Places	🏠	1f3e0.png
+Travel & Places	🏡	1f3e1.png
+Travel & Places	🏢	1f3e2.png
+Travel & Places	🏣	1f3e3.png
+Travel & Places	🏤	1f3e4.png
+Travel & Places	🏥	1f3e5.png
+Travel & Places	🏦	1f3e6.png
+Travel & Places	🏨	1f3e8.png
+Travel & Places	🏩	1f3e9.png
+Travel & Places	🏪	1f3ea.png
+Travel & Places	🏫	1f3eb.png
+Travel & Places	🏬	1f3ec.png
+Travel & Places	🏭	1f3ed.png
+Travel & Places	🏯	1f3ef.png
+Travel & Places	🏰	1f3f0.png
+Travel & Places	💒	1f492.png
+Travel & Places	🗼	1f5fc.png
+Travel & Places	🗽	1f5fd.png
+Travel & Places	⛪	26ea.png
+Travel & Places	🕌	1f54c.png
+Travel & Places	🛕	1f6d5.png
+Travel & Places	🕍	1f54d.png
+Travel & Places	⛩️	26e9.png
+Travel & Places	🕋	1f54b.png
+Travel & Places	⛲	26f2.png
+Travel & Places	⛺	26fa.png
+Travel & Places	🌁	1f301.png
+Travel & Places	🌃	1f303.png
+Travel & Places	🏙️	1f3d9.png
+Travel & Places	🌄	1f304.png
+Travel & Places	🌅	1f305.png
+Travel & Places	🌆	1f306.png
+Travel & Places	🌇	1f307.png
+Travel & Places	🌉	1f309.png
+Travel & Places	♨️	2668.png
+Travel & Places	🎠	1f3a0.png
+Travel & Places	🛝	1f6dd.png
+Travel & Places	🎡	1f3a1.png
+Travel & Places	🎢	1f3a2.png
+Travel & Places	💈	1f488.png
+Travel & Places	🎪	1f3aa.png
+Travel & Places	🚂	1f682.png
+Travel & Places	🚃	1f683.png
+Travel & Places	🚄	1f684.png
+Travel & Places	🚅	1f685.png
+Travel & Places	🚆	1f686.png
+Travel & Places	🚇	1f687.png
+Travel & Places	🚈	1f688.png
+Travel & Places	🚉	1f689.png
+Travel & Places	🚊	1f68a.png
+Travel & Places	🚝	1f69d.png
+Travel & Places	🚞	1f69e.png
+Travel & Places	🚋	1f68b.png
+Travel & Places	🚌	1f68c.png
+Travel & Places	🚍	1f68d.png
+Travel & Places	🚎	1f68e.png
+Travel & Places	🚐	1f690.png
+Travel & Places	🚑	1f691.png
+Travel & Places	🚒	1f692.png
+Travel & Places	🚓	1f693.png
+Travel & Places	🚔	1f694.png
+Travel & Places	🚕	1f695.png
+Travel & Places	🚖	1f696.png
+Travel & Places	🚗	1f697.png
+Travel & Places	🚘	1f698.png
+Travel & Places	🚙	1f699.png
+Travel & Places	🛻	1f6fb.png
+Travel & Places	🚚	1f69a.png
+Travel & Places	🚛	1f69b.png
+Travel & Places	🚜	1f69c.png
+Travel & Places	🏎️	1f3ce.png
+Travel & Places	🏍️	1f3cd.png
+Travel & Places	🛵	1f6f5.png
+Travel & Places	🦽	1f9bd.png
+Travel & Places	🦼	1f9bc.png
+Travel & Places	🛺	1f6fa.png
+Travel & Places	🚲	1f6b2.png
+Travel & Places	🛴	1f6f4.png
+Travel & Places	🛹	1f6f9.png
+Travel & Places	🛼	1f6fc.png
+Travel & Places	🚏	1f68f.png
+Travel & Places	🛣️	1f6e3.png
+Travel & Places	🛤️	1f6e4.png
+Travel & Places	🛢️	1f6e2.png
+Travel & Places	⛽	26fd.png
+Travel & Places	🛞	1f6de.png
+Travel & Places	🚨	1f6a8.png
+Travel & Places	🚥	1f6a5.png
+Travel & Places	🚦	1f6a6.png
+Travel & Places	🛑	1f6d1.png
+Travel & Places	🚧	1f6a7.png
+Travel & Places	⚓	2693.png
+Travel & Places	🛟	1f6df.png
+Travel & Places	⛵	26f5.png
+Travel & Places	🛶	1f6f6.png
+Travel & Places	🚤	1f6a4.png
+Travel & Places	🛳️	1f6f3.png
+Travel & Places	⛴️	26f4.png
+Travel & Places	🛥️	1f6e5.png
+Travel & Places	🚢	1f6a2.png
+Travel & Places	✈️	2708.png
+Travel & Places	🛩️	1f6e9.png
+Travel & Places	🛫	1f6eb.png
+Travel & Places	🛬	1f6ec.png
+Travel & Places	🪂	1fa82.png
+Travel & Places	💺	1f4ba.png
+Travel & Places	🚁	1f681.png
+Travel & Places	🚟	1f69f.png
+Travel & Places	🚠	1f6a0.png
+Travel & Places	🚡	1f6a1.png
+Travel & Places	🛰️	1f6f0.png
+Travel & Places	🚀	1f680.png
+Travel & Places	🛸	1f6f8.png
+Travel & Places	🛎️	1f6ce.png
+Travel & Places	🧳	1f9f3.png
+Travel & Places	⌛	231b.png
+Travel & Places	⏳	23f3.png
+Travel & Places	⌚	231a.png
+Travel & Places	⏰	23f0.png
+Travel & Places	⏱️	23f1.png
+Travel & Places	⏲️	23f2.png
+Travel & Places	🕰️	1f570.png
+Travel & Places	🕛	1f55b.png
+Travel & Places	🕧	1f567.png
+Travel & Places	🕐	1f550.png
+Travel & Places	🕜	1f55c.png
+Travel & Places	🕑	1f551.png
+Travel & Places	🕝	1f55d.png
+Travel & Places	🕒	1f552.png
+Travel & Places	🕞	1f55e.png
+Travel & Places	🕓	1f553.png
+Travel & Places	🕟	1f55f.png
+Travel & Places	🕔	1f554.png
+Travel & Places	🕠	1f560.png
+Travel & Places	🕕	1f555.png
+Travel & Places	🕡	1f561.png
+Travel & Places	🕖	1f556.png
+Travel & Places	🕢	1f562.png
+Travel & Places	🕗	1f557.png
+Travel & Places	🕣	1f563.png
+Travel & Places	🕘	1f558.png
+Travel & Places	🕤	1f564.png
+Travel & Places	🕙	1f559.png
+Travel & Places	🕥	1f565.png
+Travel & Places	🕚	1f55a.png
+Travel & Places	🕦	1f566.png
+Travel & Places	🌑	1f311.png
+Travel & Places	🌒	1f312.png
+Travel & Places	🌓	1f313.png
+Travel & Places	🌔	1f314.png
+Travel & Places	🌕	1f315.png
+Travel & Places	🌖	1f316.png
+Travel & Places	🌗	1f317.png
+Travel & Places	🌘	1f318.png
+Travel & Places	🌙	1f319.png
+Travel & Places	🌚	1f31a.png
+Travel & Places	🌛	1f31b.png
+Travel & Places	🌜	1f31c.png
+Travel & Places	🌡️	1f321.png
+Travel & Places	☀️	2600.png
+Travel & Places	🌝	1f31d.png
+Travel & Places	🌞	1f31e.png
+Travel & Places	🪐	1fa90.png
+Travel & Places	⭐	2b50.png
+Travel & Places	🌟	1f31f.png
+Travel & Places	🌠	1f320.png
+Travel & Places	🌌	1f30c.png
+Travel & Places	☁️	2601.png
+Travel & Places	⛅	26c5.png
+Travel & Places	⛈️	26c8.png
+Travel & Places	🌤️	1f324.png
+Travel & Places	🌥️	1f325.png
+Travel & Places	🌦️	1f326.png
+Travel & Places	🌧️	1f327.png
+Travel & Places	🌨️	1f328.png
+Travel & Places	🌩️	1f329.png
+Travel & Places	🌪️	1f32a.png
+Travel & Places	🌫️	1f32b.png
+Travel & Places	🌬️	1f32c.png
+Travel & Places	🌀	1f300.png
+Travel & Places	🌈	1f308.png
+Travel & Places	🌂	1f302.png
+Travel & Places	☂️	2602.png
+Travel & Places	☔	2614.png
+Travel & Places	⛱️	26f1.png
+Travel & Places	⚡	26a1.png
+Travel & Places	❄️	2744.png
+Travel & Places	☃️	2603.png
+Travel & Places	⛄	26c4.png
+Travel & Places	☄️	2604.png
+Travel & Places	🔥	1f525.png
+Travel & Places	💧	1f4a7.png
+Travel & Places	🌊	1f30a.png
+Activities	🎃	1f383.png
+Activities	🎄	1f384.png
+Activities	🎆	1f386.png
+Activities	🎇	1f387.png
+Activities	🧨	1f9e8.png
+Activities	✨	2728.png
+Activities	🎈	1f388.png
+Activities	🎉	1f389.png
+Activities	🎊	1f38a.png
+Activities	🎋	1f38b.png
+Activities	🎍	1f38d.png
+Activities	🎎	1f38e.png
+Activities	🎏	1f38f.png
+Activities	🎐	1f390.png
+Activities	🎑	1f391.png
+Activities	🧧	1f9e7.png
+Activities	🎀	1f380.png
+Activities	🎁	1f381.png
+Activities	🎗️	1f397.png
+Activities	🎟️	1f39f.png
+Activities	🎫	1f3ab.png
+Activities	🎖️	1f396.png
+Activities	🏆	1f3c6.png
+Activities	🏅	1f3c5.png
+Activities	🥇	1f947.png
+Activities	🥈	1f948.png
+Activities	🥉	1f949.png
+Activities	⚽	26bd.png
+Activities	⚾	26be.png
+Activities	🥎	1f94e.png
+Activities	🏀	1f3c0.png
+Activities	🏐	1f3d0.png
+Activities	🏈	1f3c8.png
+Activities	🏉	1f3c9.png
+Activities	🎾	1f3be.png
+Activities	🥏	1f94f.png
+Activities	🎳	1f3b3.png
+Activities	🏏	1f3cf.png
+Activities	🏑	1f3d1.png
+Activities	🏒	1f3d2.png
+Activities	🥍	1f94d.png
+Activities	🏓	1f3d3.png
+Activities	🏸	1f3f8.png
+Activities	🥊	1f94a.png
+Activities	🥋	1f94b.png
+Activities	🥅	1f945.png
+Activities	⛳	26f3.png
+Activities	⛸️	26f8.png
+Activities	🎣	1f3a3.png
+Activities	🤿	1f93f.png
+Activities	🎽	1f3bd.png
+Activities	🎿	1f3bf.png
+Activities	🛷	1f6f7.png
+Activities	🥌	1f94c.png
+Activities	🎯	1f3af.png
+Activities	🪀	1fa80.png
+Activities	🪁	1fa81.png
+Activities	🔫	1f52b.png
+Activities	🎱	1f3b1.png
+Activities	🔮	1f52e.png
+Activities	🪄	1fa84.png
+Activities	🎮	1f3ae.png
+Activities	🕹️	1f579.png
+Activities	🎰	1f3b0.png
+Activities	🎲	1f3b2.png
+Activities	🧩	1f9e9.png
+Activities	🧸	1f9f8.png
+Activities	🪅	1fa85.png
+Activities	🪩	1faa9.png
+Activities	🪆	1fa86.png
+Activities	♠️	2660.png
+Activities	♥️	2665.png
+Activities	♦️	2666.png
+Activities	♣️	2663.png
+Activities	♟️	265f.png
+Activities	🃏	1f0cf.png
+Activities	🀄	1f004.png
+Activities	🎴	1f3b4.png
+Activities	🎭	1f3ad.png
+Activities	🖼️	1f5bc.png
+Activities	🎨	1f3a8.png
+Activities	🧵	1f9f5.png
+Activities	🪡	1faa1.png
+Activities	🧶	1f9f6.png
+Activities	🪢	1faa2.png
+Objects	👓	1f453.png
+Objects	🕶️	1f576.png
+Objects	🥽	1f97d.png
+Objects	🥼	1f97c.png
+Objects	🦺	1f9ba.png
+Objects	👔	1f454.png
+Objects	👕	1f455.png
+Objects	👖	1f456.png
+Objects	🧣	1f9e3.png
+Objects	🧤	1f9e4.png
+Objects	🧥	1f9e5.png
+Objects	🧦	1f9e6.png
+Objects	👗	1f457.png
+Objects	👘	1f458.png
+Objects	🥻	1f97b.png
+Objects	🩱	1fa71.png
+Objects	🩲	1fa72.png
+Objects	🩳	1fa73.png
+Objects	👙	1f459.png
+Objects	👚	1f45a.png
+Objects	🪭	1faad.png
+Objects	👛	1f45b.png
+Objects	👜	1f45c.png
+Objects	👝	1f45d.png
+Objects	🛍️	1f6cd.png
+Objects	🎒	1f392.png
+Objects	🩴	1fa74.png
+Objects	👞	1f45e.png
+Objects	👟	1f45f.png
+Objects	🥾	1f97e.png
+Objects	🥿	1f97f.png
+Objects	👠	1f460.png
+Objects	👡	1f461.png
+Objects	🩰	1fa70.png
+Objects	👢	1f462.png
+Objects	🪮	1faae.png
+Objects	👑	1f451.png
+Objects	👒	1f452.png
+Objects	🎩	1f3a9.png
+Objects	🎓	1f393.png
+Objects	🧢	1f9e2.png
+Objects	🪖	1fa96.png
+Objects	⛑️	26d1.png
+Objects	📿	1f4ff.png
+Objects	💄	1f484.png
+Objects	💍	1f48d.png
+Objects	💎	1f48e.png
+Objects	🔇	1f507.png
+Objects	🔈	1f508.png
+Objects	🔉	1f509.png
+Objects	🔊	1f50a.png
+Objects	📢	1f4e2.png
+Objects	📣	1f4e3.png
+Objects	📯	1f4ef.png
+Objects	🔔	1f514.png
+Objects	🔕	1f515.png
+Objects	🎼	1f3bc.png
+Objects	🎵	1f3b5.png
+Objects	🎶	1f3b6.png
+Objects	🎙️	1f399.png
+Objects	🎚️	1f39a.png
+Objects	🎛️	1f39b.png
+Objects	🎤	1f3a4.png
+Objects	🎧	1f3a7.png
+Objects	📻	1f4fb.png
+Objects	🎷	1f3b7.png
+Objects	🪗	1fa97.png
+Objects	🎸	1f3b8.png
+Objects	🎹	1f3b9.png
+Objects	🎺	1f3ba.png
+Objects	🎻	1f3bb.png
+Objects	🪕	1fa95.png
+Objects	🥁	1f941.png
+Objects	🪘	1fa98.png
+Objects	🪇	1fa87.png
+Objects	🪈	1fa88.png
+Objects	📱	1f4f1.png
+Objects	📲	1f4f2.png
+Objects	☎️	260e.png
+Objects	📞	1f4de.png
+Objects	📟	1f4df.png
+Objects	📠	1f4e0.png
+Objects	🔋	1f50b.png
+Objects	🪫	1faab.png
+Objects	🔌	1f50c.png
+Objects	💻	1f4bb.png
+Objects	🖥️	1f5a5.png
+Objects	🖨️	1f5a8.png
+Objects	⌨️	2328.png
+Objects	🖱️	1f5b1.png
+Objects	🖲️	1f5b2.png
+Objects	💽	1f4bd.png
+Objects	💾	1f4be.png
+Objects	💿	1f4bf.png
+Objects	📀	1f4c0.png
+Objects	🧮	1f9ee.png
+Objects	🎥	1f3a5.png
+Objects	🎞️	1f39e.png
+Objects	📽️	1f4fd.png
+Objects	🎬	1f3ac.png
+Objects	📺	1f4fa.png
+Objects	📷	1f4f7.png
+Objects	📸	1f4f8.png
+Objects	📹	1f4f9.png
+Objects	📼	1f4fc.png
+Objects	🔍	1f50d.png
+Objects	🔎	1f50e.png
+Objects	🕯️	1f56f.png
+Objects	💡	1f4a1.png
+Objects	🔦	1f526.png
+Objects	🏮	1f3ee.png
+Objects	🪔	1fa94.png
+Objects	📔	1f4d4.png
+Objects	📕	1f4d5.png
+Objects	📖	1f4d6.png
+Objects	📗	1f4d7.png
+Objects	📘	1f4d8.png
+Objects	📙	1f4d9.png
+Objects	📚	1f4da.png
+Objects	📓	1f4d3.png
+Objects	📒	1f4d2.png
+Objects	📃	1f4c3.png
+Objects	📜	1f4dc.png
+Objects	📄	1f4c4.png
+Objects	📰	1f4f0.png
+Objects	🗞️	1f5de.png
+Objects	📑	1f4d1.png
+Objects	🔖	1f516.png
+Objects	🏷️	1f3f7.png
+Objects	💰	1f4b0.png
+Objects	🪙	1fa99.png
+Objects	💴	1f4b4.png
+Objects	💵	1f4b5.png
+Objects	💶	1f4b6.png
+Objects	💷	1f4b7.png
+Objects	💸	1f4b8.png
+Objects	💳	1f4b3.png
+Objects	🧾	1f9fe.png
+Objects	💹	1f4b9.png
+Objects	✉️	2709.png
+Objects	📧	1f4e7.png
+Objects	📨	1f4e8.png
+Objects	📩	1f4e9.png
+Objects	📤	1f4e4.png
+Objects	📥	1f4e5.png
+Objects	📦	1f4e6.png
+Objects	📫	1f4eb.png
+Objects	📪	1f4ea.png
+Objects	📬	1f4ec.png
+Objects	📭	1f4ed.png
+Objects	📮	1f4ee.png
+Objects	🗳️	1f5f3.png
+Objects	✏️	270f.png
+Objects	✒️	2712.png
+Objects	🖋️	1f58b.png
+Objects	🖊️	1f58a.png
+Objects	🖌️	1f58c.png
+Objects	🖍️	1f58d.png
+Objects	📝	1f4dd.png
+Objects	💼	1f4bc.png
+Objects	📁	1f4c1.png
+Objects	📂	1f4c2.png
+Objects	🗂️	1f5c2.png
+Objects	📅	1f4c5.png
+Objects	📆	1f4c6.png
+Objects	🗒️	1f5d2.png
+Objects	🗓️	1f5d3.png
+Objects	📇	1f4c7.png
+Objects	📈	1f4c8.png
+Objects	📉	1f4c9.png
+Objects	📊	1f4ca.png
+Objects	📋	1f4cb.png
+Objects	📌	1f4cc.png
+Objects	📍	1f4cd.png
+Objects	📎	1f4ce.png
+Objects	🖇️	1f587.png
+Objects	📏	1f4cf.png
+Objects	📐	1f4d0.png
+Objects	✂️	2702.png
+Objects	🗃️	1f5c3.png
+Objects	🗄️	1f5c4.png
+Objects	🗑️	1f5d1.png
+Objects	🔒	1f512.png
+Objects	🔓	1f513.png
+Objects	🔏	1f50f.png
+Objects	🔐	1f510.png
+Objects	🔑	1f511.png
+Objects	🗝️	1f5dd.png
+Objects	🔨	1f528.png
+Objects	🪓	1fa93.png
+Objects	⛏️	26cf.png
+Objects	⚒️	2692.png
+Objects	🛠️	1f6e0.png
+Objects	🗡️	1f5e1.png
+Objects	⚔️	2694.png
+Objects	💣	1f4a3.png
+Objects	🪃	1fa83.png
+Objects	🏹	1f3f9.png
+Objects	🛡️	1f6e1.png
+Objects	🪚	1fa9a.png
+Objects	🔧	1f527.png
+Objects	🪛	1fa9b.png
+Objects	🔩	1f529.png
+Objects	⚙️	2699.png
+Objects	🗜️	1f5dc.png
+Objects	⚖️	2696.png
+Objects	🦯	1f9af.png
+Objects	🔗	1f517.png
+Objects	⛓️‍💥	26d3-fe0f-200d-1f4a5.png
+Objects	⛓️	26d3.png
+Objects	🪝	1fa9d.png
+Objects	🧰	1f9f0.png
+Objects	🧲	1f9f2.png
+Objects	🪜	1fa9c.png
+Objects	⚗️	2697.png
+Objects	🧪	1f9ea.png
+Objects	🧫	1f9eb.png
+Objects	🧬	1f9ec.png
+Objects	🔬	1f52c.png
+Objects	🔭	1f52d.png
+Objects	📡	1f4e1.png
+Objects	💉	1f489.png
+Objects	🩸	1fa78.png
+Objects	💊	1f48a.png
+Objects	🩹	1fa79.png
+Objects	🩼	1fa7c.png
+Objects	🩺	1fa7a.png
+Objects	🩻	1fa7b.png
+Objects	🚪	1f6aa.png
+Objects	🛗	1f6d7.png
+Objects	🪞	1fa9e.png
+Objects	🪟	1fa9f.png
+Objects	🛏️	1f6cf.png
+Objects	🛋️	1f6cb.png
+Objects	🪑	1fa91.png
+Objects	🚽	1f6bd.png
+Objects	🪠	1faa0.png
+Objects	🚿	1f6bf.png
+Objects	🛁	1f6c1.png
+Objects	🪤	1faa4.png
+Objects	🪒	1fa92.png
+Objects	🧴	1f9f4.png
+Objects	🧷	1f9f7.png
+Objects	🧹	1f9f9.png
+Objects	🧺	1f9fa.png
+Objects	🧻	1f9fb.png
+Objects	🪣	1faa3.png
+Objects	🧼	1f9fc.png
+Objects	🫧	1fae7.png
+Objects	🪥	1faa5.png
+Objects	🧽	1f9fd.png
+Objects	🧯	1f9ef.png
+Objects	🛒	1f6d2.png
+Objects	🚬	1f6ac.png
+Objects	⚰️	26b0.png
+Objects	🪦	1faa6.png
+Objects	⚱️	26b1.png
+Objects	🧿	1f9ff.png
+Objects	🪬	1faac.png
+Objects	🗿	1f5ff.png
+Objects	🪧	1faa7.png
+Objects	🪪	1faaa.png
+Symbols	🏧	1f3e7.png
+Symbols	🚮	1f6ae.png
+Symbols	🚰	1f6b0.png
+Symbols	♿	267f.png
+Symbols	🚹	1f6b9.png
+Symbols	🚺	1f6ba.png
+Symbols	🚻	1f6bb.png
+Symbols	🚼	1f6bc.png
+Symbols	🚾	1f6be.png
+Symbols	🛂	1f6c2.png
+Symbols	🛃	1f6c3.png
+Symbols	🛄	1f6c4.png
+Symbols	🛅	1f6c5.png
+Symbols	⚠️	26a0.png
+Symbols	🚸	1f6b8.png
+Symbols	⛔	26d4.png
+Symbols	🚫	1f6ab.png
+Symbols	🚳	1f6b3.png
+Symbols	🚭	1f6ad.png
+Symbols	🚯	1f6af.png
+Symbols	🚱	1f6b1.png
+Symbols	🚷	1f6b7.png
+Symbols	📵	1f4f5.png
+Symbols	🔞	1f51e.png
+Symbols	☢️	2622.png
+Symbols	☣️	2623.png
+Symbols	⬆️	2b06.png
+Symbols	↗️	2197.png
+Symbols	➡️	27a1.png
+Symbols	↘️	2198.png
+Symbols	⬇️	2b07.png
+Symbols	↙️	2199.png
+Symbols	⬅️	2b05.png
+Symbols	↖️	2196.png
+Symbols	↕️	2195.png
+Symbols	↔️	2194.png
+Symbols	↩️	21a9.png
+Symbols	↪️	21aa.png
+Symbols	⤴️	2934.png
+Symbols	⤵️	2935.png
+Symbols	🔃	1f503.png
+Symbols	🔄	1f504.png
+Symbols	🔙	1f519.png
+Symbols	🔚	1f51a.png
+Symbols	🔛	1f51b.png
+Symbols	🔜	1f51c.png
+Symbols	🔝	1f51d.png
+Symbols	🛐	1f6d0.png
+Symbols	⚛️	269b.png
+Symbols	🕉️	1f549.png
+Symbols	✡️	2721.png
+Symbols	☸️	2638.png
+Symbols	☯️	262f.png
+Symbols	✝️	271d.png
+Symbols	☦️	2626.png
+Symbols	☪️	262a.png
+Symbols	☮️	262e.png
+Symbols	🕎	1f54e.png
+Symbols	🔯	1f52f.png
+Symbols	🪯	1faaf.png
+Symbols	♈	2648.png
+Symbols	♉	2649.png
+Symbols	♊	264a.png
+Symbols	♋	264b.png
+Symbols	♌	264c.png
+Symbols	♍	264d.png
+Symbols	♎	264e.png
+Symbols	♏	264f.png
+Symbols	♐	2650.png
+Symbols	♑	2651.png
+Symbols	♒	2652.png
+Symbols	♓	2653.png
+Symbols	⛎	26ce.png
+Symbols	🔀	1f500.png
+Symbols	🔁	1f501.png
+Symbols	🔂	1f502.png
+Symbols	▶️	25b6.png
+Symbols	⏩	23e9.png
+Symbols	⏭️	23ed.png
+Symbols	⏯️	23ef.png
+Symbols	◀️	25c0.png
+Symbols	⏪	23ea.png
+Symbols	⏮️	23ee.png
+Symbols	🔼	1f53c.png
+Symbols	⏫	23eb.png
+Symbols	🔽	1f53d.png
+Symbols	⏬	23ec.png
+Symbols	⏸️	23f8.png
+Symbols	⏹️	23f9.png
+Symbols	⏺️	23fa.png
+Symbols	⏏️	23cf.png
+Symbols	🎦	1f3a6.png
+Symbols	🔅	1f505.png
+Symbols	🔆	1f506.png
+Symbols	📶	1f4f6.png
+Symbols	🛜	1f6dc.png
+Symbols	📳	1f4f3.png
+Symbols	📴	1f4f4.png
+Symbols	♀️	2640.png
+Symbols	♂️	2642.png
+Symbols	⚧️	26a7.png
+Symbols	✖️	2716.png
+Symbols	➕	2795.png
+Symbols	➖	2796.png
+Symbols	➗	2797.png
+Symbols	🟰	1f7f0.png
+Symbols	♾️	267e.png
+Symbols	‼️	203c.png
+Symbols	⁉️	2049.png
+Symbols	❓	2753.png
+Symbols	❔	2754.png
+Symbols	❕	2755.png
+Symbols	❗	2757.png
+Symbols	〰️	3030.png
+Symbols	💱	1f4b1.png
+Symbols	💲	1f4b2.png
+Symbols	⚕️	2695.png
+Symbols	♻️	267b.png
+Symbols	⚜️	269c.png
+Symbols	🔱	1f531.png
+Symbols	📛	1f4db.png
+Symbols	🔰	1f530.png
+Symbols	⭕	2b55.png
+Symbols	✅	2705.png
+Symbols	☑️	2611.png
+Symbols	✔️	2714.png
+Symbols	❌	274c.png
+Symbols	❎	274e.png
+Symbols	➰	27b0.png
+Symbols	➿	27bf.png
+Symbols	〽️	303d.png
+Symbols	✳️	2733.png
+Symbols	✴️	2734.png
+Symbols	❇️	2747.png
+Symbols	©️	a9.png
+Symbols	®️	ae.png
+Symbols	™️	2122.png
+Symbols	#️⃣	23-20e3.png
+Symbols	*️⃣	2a-20e3.png
+Symbols	0️⃣	30-20e3.png
+Symbols	1️⃣	31-20e3.png
+Symbols	2️⃣	32-20e3.png
+Symbols	3️⃣	33-20e3.png
+Symbols	4️⃣	34-20e3.png
+Symbols	5️⃣	35-20e3.png
+Symbols	6️⃣	36-20e3.png
+Symbols	7️⃣	37-20e3.png
+Symbols	8️⃣	38-20e3.png
+Symbols	9️⃣	39-20e3.png
+Symbols	🔟	1f51f.png
+Symbols	🔠	1f520.png
+Symbols	🔡	1f521.png
+Symbols	🔢	1f522.png
+Symbols	🔣	1f523.png
+Symbols	🔤	1f524.png
+Symbols	🅰️	1f170.png
+Symbols	🆎	1f18e.png
+Symbols	🅱️	1f171.png
+Symbols	🆑	1f191.png
+Symbols	🆒	1f192.png
+Symbols	🆓	1f193.png
+Symbols	ℹ️	2139.png
+Symbols	🆔	1f194.png
+Symbols	Ⓜ️	24c2.png
+Symbols	🆕	1f195.png
+Symbols	🆖	1f196.png
+Symbols	🅾️	1f17e.png
+Symbols	🆗	1f197.png
+Symbols	🅿️	1f17f.png
+Symbols	🆘	1f198.png
+Symbols	🆙	1f199.png
+Symbols	🆚	1f19a.png
+Symbols	🈁	1f201.png
+Symbols	🈂️	1f202.png
+Symbols	🈷️	1f237.png
+Symbols	🈶	1f236.png
+Symbols	🈯	1f22f.png
+Symbols	🉐	1f250.png
+Symbols	🈹	1f239.png
+Symbols	🈚	1f21a.png
+Symbols	🈲	1f232.png
+Symbols	🉑	1f251.png
+Symbols	🈸	1f238.png
+Symbols	🈴	1f234.png
+Symbols	🈳	1f233.png
+Symbols	㊗️	3297.png
+Symbols	㊙️	3299.png
+Symbols	🈺	1f23a.png
+Symbols	🈵	1f235.png
+Symbols	🔴	1f534.png
+Symbols	🟠	1f7e0.png
+Symbols	🟡	1f7e1.png
+Symbols	🟢	1f7e2.png
+Symbols	🔵	1f535.png
+Symbols	🟣	1f7e3.png
+Symbols	🟤	1f7e4.png
+Symbols	⚫	26ab.png
+Symbols	⚪	26aa.png
+Symbols	🟥	1f7e5.png
+Symbols	🟧	1f7e7.png
+Symbols	🟨	1f7e8.png
+Symbols	🟩	1f7e9.png
+Symbols	🟦	1f7e6.png
+Symbols	🟪	1f7ea.png
+Symbols	🟫	1f7eb.png
+Symbols	⬛	2b1b.png
+Symbols	⬜	2b1c.png
+Symbols	◼️	25fc.png
+Symbols	◻️	25fb.png
+Symbols	◾	25fe.png
+Symbols	◽	25fd.png
+Symbols	▪️	25aa.png
+Symbols	▫️	25ab.png
+Symbols	🔶	1f536.png
+Symbols	🔷	1f537.png
+Symbols	🔸	1f538.png
+Symbols	🔹	1f539.png
+Symbols	🔺	1f53a.png
+Symbols	🔻	1f53b.png
+Symbols	💠	1f4a0.png
+Symbols	🔘	1f518.png
+Symbols	🔳	1f533.png
+Symbols	🔲	1f532.png
+Flags	🏁	1f3c1.png
+Flags	🚩	1f6a9.png
+Flags	🎌	1f38c.png
+Flags	🏴	1f3f4.png
+Flags	🏳️	1f3f3.png
+Flags	🏳️‍🌈	1f3f3-fe0f-200d-1f308.png
+Flags	🏳️‍⚧️	1f3f3-fe0f-200d-26a7-fe0f.png
+Flags	🏴‍☠️	1f3f4-200d-2620-fe0f.png
+Flags	🇦🇨	1f1e6-1f1e8.png
+Flags	🇦🇩	1f1e6-1f1e9.png
+Flags	🇦🇪	1f1e6-1f1ea.png
+Flags	🇦🇫	1f1e6-1f1eb.png
+Flags	🇦🇬	1f1e6-1f1ec.png
+Flags	🇦🇮	1f1e6-1f1ee.png
+Flags	🇦🇱	1f1e6-1f1f1.png
+Flags	🇦🇲	1f1e6-1f1f2.png
+Flags	🇦🇴	1f1e6-1f1f4.png
+Flags	🇦🇶	1f1e6-1f1f6.png
+Flags	🇦🇷	1f1e6-1f1f7.png
+Flags	🇦🇸	1f1e6-1f1f8.png
+Flags	🇦🇹	1f1e6-1f1f9.png
+Flags	🇦🇺	1f1e6-1f1fa.png
+Flags	🇦🇼	1f1e6-1f1fc.png
+Flags	🇦🇽	1f1e6-1f1fd.png
+Flags	🇦🇿	1f1e6-1f1ff.png
+Flags	🇧🇦	1f1e7-1f1e6.png
+Flags	🇧🇧	1f1e7-1f1e7.png
+Flags	🇧🇩	1f1e7-1f1e9.png
+Flags	🇧🇪	1f1e7-1f1ea.png
+Flags	🇧🇫	1f1e7-1f1eb.png
+Flags	🇧🇬	1f1e7-1f1ec.png
+Flags	🇧🇭	1f1e7-1f1ed.png
+Flags	🇧🇮	1f1e7-1f1ee.png
+Flags	🇧🇯	1f1e7-1f1ef.png
+Flags	🇧🇱	1f1e7-1f1f1.png
+Flags	🇧🇲	1f1e7-1f1f2.png
+Flags	🇧🇳	1f1e7-1f1f3.png
+Flags	🇧🇴	1f1e7-1f1f4.png
+Flags	🇧🇶	1f1e7-1f1f6.png
+Flags	🇧🇷	1f1e7-1f1f7.png
+Flags	🇧🇸	1f1e7-1f1f8.png
+Flags	🇧🇹	1f1e7-1f1f9.png
+Flags	🇧🇻	1f1e7-1f1fb.png
+Flags	🇧🇼	1f1e7-1f1fc.png
+Flags	🇧🇾	1f1e7-1f1fe.png
+Flags	🇧🇿	1f1e7-1f1ff.png
+Flags	🇨🇦	1f1e8-1f1e6.png
+Flags	🇨🇨	1f1e8-1f1e8.png
+Flags	🇨🇩	1f1e8-1f1e9.png
+Flags	🇨🇫	1f1e8-1f1eb.png
+Flags	🇨🇬	1f1e8-1f1ec.png
+Flags	🇨🇭	1f1e8-1f1ed.png
+Flags	🇨🇮	1f1e8-1f1ee.png
+Flags	🇨🇰	1f1e8-1f1f0.png
+Flags	🇨🇱	1f1e8-1f1f1.png
+Flags	🇨🇲	1f1e8-1f1f2.png
+Flags	🇨🇳	1f1e8-1f1f3.png
+Flags	🇨🇴	1f1e8-1f1f4.png
+Flags	🇨🇵	1f1e8-1f1f5.png
+Flags	🇨🇷	1f1e8-1f1f7.png
+Flags	🇨🇺	1f1e8-1f1fa.png
+Flags	🇨🇻	1f1e8-1f1fb.png
+Flags	🇨🇼	1f1e8-1f1fc.png
+Flags	🇨🇽	1f1e8-1f1fd.png
+Flags	🇨🇾	1f1e8-1f1fe.png
+Flags	🇨🇿	1f1e8-1f1ff.png
+Flags	🇩🇪	1f1e9-1f1ea.png
+Flags	🇩🇬	1f1e9-1f1ec.png
+Flags	🇩🇯	1f1e9-1f1ef.png
+Flags	🇩🇰	1f1e9-1f1f0.png
+Flags	🇩🇲	1f1e9-1f1f2.png
+Flags	🇩🇴	1f1e9-1f1f4.png
+Flags	🇩🇿	1f1e9-1f1ff.png
+Flags	🇪🇦	1f1ea-1f1e6.png
+Flags	🇪🇨	1f1ea-1f1e8.png
+Flags	🇪🇪	1f1ea-1f1ea.png
+Flags	🇪🇬	1f1ea-1f1ec.png
+Flags	🇪🇭	1f1ea-1f1ed.png
+Flags	🇪🇷	1f1ea-1f1f7.png
+Flags	🇪🇸	1f1ea-1f1f8.png
+Flags	🇪🇹	1f1ea-1f1f9.png
+Flags	🇪🇺	1f1ea-1f1fa.png
+Flags	🇫🇮	1f1eb-1f1ee.png
+Flags	🇫🇯	1f1eb-1f1ef.png
+Flags	🇫🇰	1f1eb-1f1f0.png
+Flags	🇫🇲	1f1eb-1f1f2.png
+Flags	🇫🇴	1f1eb-1f1f4.png
+Flags	🇫🇷	1f1eb-1f1f7.png
+Flags	🇬🇦	1f1ec-1f1e6.png
+Flags	🇬🇧	1f1ec-1f1e7.png
+Flags	🇬🇩	1f1ec-1f1e9.png
+Flags	🇬🇪	1f1ec-1f1ea.png
+Flags	🇬🇫	1f1ec-1f1eb.png
+Flags	🇬🇬	1f1ec-1f1ec.png
+Flags	🇬🇭	1f1ec-1f1ed.png
+Flags	🇬🇮	1f1ec-1f1ee.png
+Flags	🇬🇱	1f1ec-1f1f1.png
+Flags	🇬🇲	1f1ec-1f1f2.png
+Flags	🇬🇳	1f1ec-1f1f3.png
+Flags	🇬🇵	1f1ec-1f1f5.png
+Flags	🇬🇶	1f1ec-1f1f6.png
+Flags	🇬🇷	1f1ec-1f1f7.png
+Flags	🇬🇸	1f1ec-1f1f8.png
+Flags	🇬🇹	1f1ec-1f1f9.png
+Flags	🇬🇺	1f1ec-1f1fa.png
+Flags	🇬🇼	1f1ec-1f1fc.png
+Flags	🇬🇾	1f1ec-1f1fe.png
+Flags	🇭🇰	1f1ed-1f1f0.png
+Flags	🇭🇲	1f1ed-1f1f2.png
+Flags	🇭🇳	1f1ed-1f1f3.png
+Flags	🇭🇷	1f1ed-1f1f7.png
+Flags	🇭🇹	1f1ed-1f1f9.png
+Flags	🇭🇺	1f1ed-1f1fa.png
+Flags	🇮🇨	1f1ee-1f1e8.png
+Flags	🇮🇩	1f1ee-1f1e9.png
+Flags	🇮🇪	1f1ee-1f1ea.png
+Flags	🇮🇱	1f1ee-1f1f1.png
+Flags	🇮🇲	1f1ee-1f1f2.png
+Flags	🇮🇳	1f1ee-1f1f3.png
+Flags	🇮🇴	1f1ee-1f1f4.png
+Flags	🇮🇶	1f1ee-1f1f6.png
+Flags	🇮🇷	1f1ee-1f1f7.png
+Flags	🇮🇸	1f1ee-1f1f8.png
+Flags	🇮🇹	1f1ee-1f1f9.png
+Flags	🇯🇪	1f1ef-1f1ea.png
+Flags	🇯🇲	1f1ef-1f1f2.png
+Flags	🇯🇴	1f1ef-1f1f4.png
+Flags	🇯🇵	1f1ef-1f1f5.png
+Flags	🇰🇪	1f1f0-1f1ea.png
+Flags	🇰🇬	1f1f0-1f1ec.png
+Flags	🇰🇭	1f1f0-1f1ed.png
+Flags	🇰🇮	1f1f0-1f1ee.png
+Flags	🇰🇲	1f1f0-1f1f2.png
+Flags	🇰🇳	1f1f0-1f1f3.png
+Flags	🇰🇵	1f1f0-1f1f5.png
+Flags	🇰🇷	1f1f0-1f1f7.png
+Flags	🇰🇼	1f1f0-1f1fc.png
+Flags	🇰🇾	1f1f0-1f1fe.png
+Flags	🇰🇿	1f1f0-1f1ff.png
+Flags	🇱🇦	1f1f1-1f1e6.png
+Flags	🇱🇧	1f1f1-1f1e7.png
+Flags	🇱🇨	1f1f1-1f1e8.png
+Flags	🇱🇮	1f1f1-1f1ee.png
+Flags	🇱🇰	1f1f1-1f1f0.png
+Flags	🇱🇷	1f1f1-1f1f7.png
+Flags	🇱🇸	1f1f1-1f1f8.png
+Flags	🇱🇹	1f1f1-1f1f9.png
+Flags	🇱🇺	1f1f1-1f1fa.png
+Flags	🇱🇻	1f1f1-1f1fb.png
+Flags	🇱🇾	1f1f1-1f1fe.png
+Flags	🇲🇦	1f1f2-1f1e6.png
+Flags	🇲🇨	1f1f2-1f1e8.png
+Flags	🇲🇩	1f1f2-1f1e9.png
+Flags	🇲🇪	1f1f2-1f1ea.png
+Flags	🇲🇫	1f1f2-1f1eb.png
+Flags	🇲🇬	1f1f2-1f1ec.png
+Flags	🇲🇭	1f1f2-1f1ed.png
+Flags	🇲🇰	1f1f2-1f1f0.png
+Flags	🇲🇱	1f1f2-1f1f1.png
+Flags	🇲🇲	1f1f2-1f1f2.png
+Flags	🇲🇳	1f1f2-1f1f3.png
+Flags	🇲🇴	1f1f2-1f1f4.png
+Flags	🇲🇵	1f1f2-1f1f5.png
+Flags	🇲🇶	1f1f2-1f1f6.png
+Flags	🇲🇷	1f1f2-1f1f7.png
+Flags	🇲🇸	1f1f2-1f1f8.png
+Flags	🇲🇹	1f1f2-1f1f9.png
+Flags	🇲🇺	1f1f2-1f1fa.png
+Flags	🇲🇻	1f1f2-1f1fb.png
+Flags	🇲🇼	1f1f2-1f1fc.png
+Flags	🇲🇽	1f1f2-1f1fd.png
+Flags	🇲🇾	1f1f2-1f1fe.png
+Flags	🇲🇿	1f1f2-1f1ff.png
+Flags	🇳🇦	1f1f3-1f1e6.png
+Flags	🇳🇨	1f1f3-1f1e8.png
+Flags	🇳🇪	1f1f3-1f1ea.png
+Flags	🇳🇫	1f1f3-1f1eb.png
+Flags	🇳🇬	1f1f3-1f1ec.png
+Flags	🇳🇮	1f1f3-1f1ee.png
+Flags	🇳🇱	1f1f3-1f1f1.png
+Flags	🇳🇴	1f1f3-1f1f4.png
+Flags	🇳🇵	1f1f3-1f1f5.png
+Flags	🇳🇷	1f1f3-1f1f7.png
+Flags	🇳🇺	1f1f3-1f1fa.png
+Flags	🇳🇿	1f1f3-1f1ff.png
+Flags	🇴🇲	1f1f4-1f1f2.png
+Flags	🇵🇦	1f1f5-1f1e6.png
+Flags	🇵🇪	1f1f5-1f1ea.png
+Flags	🇵🇫	1f1f5-1f1eb.png
+Flags	🇵🇬	1f1f5-1f1ec.png
+Flags	🇵🇭	1f1f5-1f1ed.png
+Flags	🇵🇰	1f1f5-1f1f0.png
+Flags	🇵🇱	1f1f5-1f1f1.png
+Flags	🇵🇲	1f1f5-1f1f2.png
+Flags	🇵🇳	1f1f5-1f1f3.png
+Flags	🇵🇷	1f1f5-1f1f7.png
+Flags	🇵🇸	1f1f5-1f1f8.png
+Flags	🇵🇹	1f1f5-1f1f9.png
+Flags	🇵🇼	1f1f5-1f1fc.png
+Flags	🇵🇾	1f1f5-1f1fe.png
+Flags	🇶🇦	1f1f6-1f1e6.png
+Flags	🇷🇪	1f1f7-1f1ea.png
+Flags	🇷🇴	1f1f7-1f1f4.png
+Flags	🇷🇸	1f1f7-1f1f8.png
+Flags	🇷🇺	1f1f7-1f1fa.png
+Flags	🇷🇼	1f1f7-1f1fc.png
+Flags	🇸🇦	1f1f8-1f1e6.png
+Flags	🇸🇧	1f1f8-1f1e7.png
+Flags	🇸🇨	1f1f8-1f1e8.png
+Flags	🇸🇩	1f1f8-1f1e9.png
+Flags	🇸🇪	1f1f8-1f1ea.png
+Flags	🇸🇬	1f1f8-1f1ec.png
+Flags	🇸🇭	1f1f8-1f1ed.png
+Flags	🇸🇮	1f1f8-1f1ee.png
+Flags	🇸🇯	1f1f8-1f1ef.png
+Flags	🇸🇰	1f1f8-1f1f0.png
+Flags	🇸🇱	1f1f8-1f1f1.png
+Flags	🇸🇲	1f1f8-1f1f2.png
+Flags	🇸🇳	1f1f8-1f1f3.png
+Flags	🇸🇴	1f1f8-1f1f4.png
+Flags	🇸🇷	1f1f8-1f1f7.png
+Flags	🇸🇸	1f1f8-1f1f8.png
+Flags	🇸🇹	1f1f8-1f1f9.png
+Flags	🇸🇻	1f1f8-1f1fb.png
+Flags	🇸🇽	1f1f8-1f1fd.png
+Flags	🇸🇾	1f1f8-1f1fe.png
+Flags	🇸🇿	1f1f8-1f1ff.png
+Flags	🇹🇦	1f1f9-1f1e6.png
+Flags	🇹🇨	1f1f9-1f1e8.png
+Flags	🇹🇩	1f1f9-1f1e9.png
+Flags	🇹🇫	1f1f9-1f1eb.png
+Flags	🇹🇬	1f1f9-1f1ec.png
+Flags	🇹🇭	1f1f9-1f1ed.png
+Flags	🇹🇯	1f1f9-1f1ef.png
+Flags	🇹🇰	1f1f9-1f1f0.png
+Flags	🇹🇱	1f1f9-1f1f1.png
+Flags	🇹🇲	1f1f9-1f1f2.png
+Flags	🇹🇳	1f1f9-1f1f3.png
+Flags	🇹🇴	1f1f9-1f1f4.png
+Flags	🇹🇷	1f1f9-1f1f7.png
+Flags	🇹🇹	1f1f9-1f1f9.png
+Flags	🇹🇻	1f1f9-1f1fb.png
+Flags	🇹🇼	1f1f9-1f1fc.png
+Flags	🇹🇿	1f1f9-1f1ff.png
+Flags	🇺🇦	1f1fa-1f1e6.png
+Flags	🇺🇬	1f1fa-1f1ec.png
+Flags	🇺🇲	1f1fa-1f1f2.png
+Flags	🇺🇳	1f1fa-1f1f3.png
+Flags	🇺🇸	1f1fa-1f1f8.png
+Flags	🇺🇾	1f1fa-1f1fe.png
+Flags	🇺🇿	1f1fa-1f1ff.png
+Flags	🇻🇦	1f1fb-1f1e6.png
+Flags	🇻🇨	1f1fb-1f1e8.png
+Flags	🇻🇪	1f1fb-1f1ea.png
+Flags	🇻🇬	1f1fb-1f1ec.png
+Flags	🇻🇮	1f1fb-1f1ee.png
+Flags	🇻🇳	1f1fb-1f1f3.png
+Flags	🇻🇺	1f1fb-1f1fa.png
+Flags	🇼🇫	1f1fc-1f1eb.png
+Flags	🇼🇸	1f1fc-1f1f8.png
+Flags	🇽🇰	1f1fd-1f1f0.png
+Flags	🇾🇪	1f1fe-1f1ea.png
+Flags	🇾🇹	1f1fe-1f1f9.png
+Flags	🇿🇦	1f1ff-1f1e6.png
+Flags	🇿🇲	1f1ff-1f1f2.png
+Flags	🇿🇼	1f1ff-1f1fc.png
+Flags	🏴󠁧󠁢󠁥󠁮󠁧󠁿	1f3f4-e0067-e0062-e0065-e006e-e0067-e007f.png
+Flags	🏴󠁧󠁢󠁳󠁣󠁴󠁿	1f3f4-e0067-e0062-e0073-e0063-e0074-e007f.png
+Flags	🏴󠁧󠁢󠁷󠁬󠁳󠁿	1f3f4-e0067-e0062-e0077-e006c-e0073-e007f.png
