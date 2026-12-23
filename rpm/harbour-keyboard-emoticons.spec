@@ -14,7 +14,7 @@ Requires:       jolla-keyboard >= 0.10.4
 
 %description
 An additional selectable Sailfish/Jolla Maliit keyboard layout containing
-260 color emoji. Graphics are unmodified Twemoji v15.1.0 assets.
+1897 color emoji. Graphics are unmodified Twemoji v15.1.0 assets.
 
 %prep
 # The build script supplies the reviewed checkout as %%{_sourcedir}.
@@ -47,3 +47,6 @@ install -m 0644 %{_sourcedir}/keyboard/twemoji/72x72/*.png %{buildroot}%{layoutd
 %changelog
 * Thu Jan 01 2026 Jussi Rantala - 1.0.0-1
 - Package the reviewed 260-emoji Sailfish OS 5.2 baseline.
+
+* Thu Dec 24 2026 Jussi Rantala - 1.0.0-1
+- Not released: full Emoji 15.1 set (1897 emoji) with a category bar.

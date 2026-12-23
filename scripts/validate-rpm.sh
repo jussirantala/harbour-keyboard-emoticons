@@ -26,6 +26,6 @@ test "$(rpm -qp --qf '%{ARCH}\n' "$rpm_file")" = noarch
 test "$(rpm -qp --qf '%{VERSION}\n' "$rpm_file")" = "$(awk '/^Version:/ {print $2}' "$root/rpm/harbour-keyboard-emoticons.spec")"
 rpm -qp --requires "$rpm_file" | grep -Fx 'jolla-keyboard >= 0.10.4'
 ! rpm -qp --scripts "$rpm_file" | grep -q .
-test "$(grep -c "\.png$" "$actual")" -eq 260
+test "$(grep -c "\.png$" "$actual")" -eq "$(awk 'NR > 1' "$root/keyboard/emoji-manifest.tsv" | wc -l)"
 ! grep -E '^/usr/share($|/maliit$|/maliit/plugins$|/maliit/plugins/com$|/maliit/plugins/com/jolla$|/maliit/plugins/com/jolla/layouts$)' "$actual"
 printf 'Validated exact RPM payload, noarch metadata, dependency, and absence of scriptlets\n'

@@ -1,6 +1,6 @@
 # Emoticons keyboard for Sailfish OS
 
-A color emoji keyboard layout for Sailfish OS 5.2 that adds 260 Twemoji emoji to
+A color emoji keyboard layout for Sailfish OS 5.2 that adds 1,897 Twemoji emoji to
 the Jolla (Maliit) keyboard. The layout presents a vertically scrolling grid;
 tapping a key inserts one emoji, dragging scrolls without inserting. Released as
 a noarch RPM on [GitHub Releases](https://github.com/jussirantala/harbour-keyboard-emoticons/releases).
@@ -9,14 +9,21 @@ a noarch RPM on [GitHub Releases](https://github.com/jussirantala/harbour-keyboa
 
 ## Features
 
-- 260 color emoji in nine groups: faces/emotions (59), gestures/people (31),
-  hearts (15), animals/nature (40), food (30), activities (20), travel (25),
-  objects (25), symbols (15).
+- 1,897 color emoji: every fully-qualified emoji of Unicode Emoji 15.1 except
+  skin-tone variants, in Unicode order, in the nine official groups: Smileys &
+  Emotion (167), People & Body (385), Animals & Nature (153), Food & Drink (135),
+  Travel & Places (218), Activities (85), Objects (262), Symbols (223),
+  Flags (269).
+- Category bar above the grid: tap a group icon to jump to its first emoji.
 - Vertically scrolling grid: 8 columns in portrait, 12 in landscape.
 - Tap inserts one emoji; dragging scrolls the view without inserting.
 - Bottom row: ABC (return to previous layout), space, enter, backspace.
 - Ambiguous symbols (❤️ ✌️ ✈️ ⚠️) are sent with U+FE0F to force emoji
   presentation.
+- **Known limitations:** skin-tone modifier variants (U+1F3FB..U+1F3FF) are
+  left out to keep the grid usable, so people/hand emoji are only available in
+  the default yellow tone. 👁️‍🗨️ (eye in speech bubble) is left out because the
+  asset name does not match the naming rule.
 - Split mode is not supported (the scrolling grid cannot preserve split-row geometry).
 
 ## Installation
@@ -61,7 +68,8 @@ From the repository root:
 ./scripts/validate-rpm.sh dist/harbour-keyboard-emoticons-1.0.0-1.noarch.rpm
 ```
 
-`keyboard/emoji-manifest.tsv` is the canonical emoji list; the QML model must
+`keyboard/emoji-manifest.tsv` is the canonical emoji list, generated with
+`scripts/generate-emoji.py emoji-test.txt <twemoji v15.1.0>/assets/72x72`; the QML model must
 match it exactly and `validate.sh` enforces this. Packaging and release details
 are in [PACKAGING.md](PACKAGING.md).
 
@@ -69,7 +77,7 @@ The RPM requires `jolla-keyboard >= 0.10.4` and contains no scriptlets.
 
 ## How it works
 
-`keyboard/emoticons.qml` is a clipped `GridView` of `EmojiPictureKey`
+`keyboard/emoticons.qml` is a category bar above a clipped `GridView` of `EmojiPictureKey`
 (`BackgroundItem`) delegates. Each delegate calls
 `MInputMethodQuick.sendCommit(text)` directly on click rather than being a
 `KeyBase`, so the keyboard's drag-selection behavior does not apply: once a
@@ -81,7 +89,7 @@ stock `HwrLayout.qml` pattern for clickable delegates inside a flickable.
 Project-authored QML, scripts, tests, and documentation are Copyright 2026
 Jussi Rantala, licensed under the BSD 3-Clause License in `LICENSE`.
 
-The 260 bundled PNG files are separate third-party material: unmodified
+The 1,897 bundled PNG files are separate third-party material: unmodified
 Twemoji graphics from [jdecked/twemoji v15.1.0](https://github.com/jdecked/twemoji/tree/v15.1.0/assets/72x72),
 licensed under **CC BY 4.0**. Upstream identifies copyrights as Copyright (c)
 2022-present Jason Sofonia & Justine De Caires and Copyright (c) 2014-2021

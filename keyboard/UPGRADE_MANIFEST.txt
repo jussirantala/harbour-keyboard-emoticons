@@ -1,6 +1,6 @@
 # Upgrade from the existing 80-emoji installation (staging only; no installation performed)
 # Named backup destination on the device:
-#   /var/lib/sailfish-emoticons-layout/backups/80-emoji-before-260/
+#   /var/lib/sailfish-emoticons-layout/backups/80-emoji-before-1897/
 # Before replacement, copy these installed paths into that destination, preserving names:
 #   emoticons.qml
 #   EmojiPictureKey.qml
@@ -10,12 +10,12 @@
 #   twemoji/72x72/ (the complete existing directory)
 # Record a sorted file list and checksums in the backup destination and verify all copied files.
 #
-# Upgrade order: copy the exact 260 PNG filenames in emoji-manifest.tsv first. Then copy
+# Upgrade order: copy the exact 1897 PNG filenames in emoji-manifest.tsv first. Then copy
 # LICENSE-GRAPHICS, NOTICE, EmojiPictureKey.qml, and layouts_emoticons.conf. Atomically replace
 # emoticons.qml last so the active model never refers to pictures that have not arrived.
 # emoji-manifest.tsv is the canonical ordered QML/PNG/upgrade inventory.
-# Do not use blanket or wildcard removal for stale files. This 260-entry expansion retains every
-# original 80-key entry, so no baseline PNG needs removal. U+FE0F remains intentionally added to
+# Do not use blanket or wildcard removal for stale files. This 1897-entry expansion retains every
+# PNG of the previous 260-entry set, so no baseline PNG needs removal. U+FE0F remains intentionally added to
 # selected ambiguous emoji-style symbols, including ❤️ and ✌️.
 #
 # Restore: atomically restore the three named QML/conf files from the backup, then restore exactly

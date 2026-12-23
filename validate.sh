@@ -14,12 +14,15 @@ grep -q '^KeyboardLayout {' "$qml"
 grep -q 'GridView {' "$qml"
 grep -q 'flickableDirection: Flickable.VerticalFlick' "$qml"
 grep -q 'text: unicodeText' "$qml"
+grep -q 'positionViewAtIndex(firstIndex' "$qml"
+grep -q 'asynchronous: true' "$key"
+grep -q 'sourceSize.width' "$key"
 grep -q '^BackgroundItem {' "$key"
 grep -q 'onClicked: MInputMethodQuick.sendCommit(text)' "$key"
 ! grep -q 'KeyBase' "$key"
 ! grep -q 'keyType' "$key"
-[ "$(grep -c 'ListElement {' "$qml")" -eq 260 ]
-[ "$(find "$assets" -maxdepth 1 -type f -name '*.png' | wc -l)" -eq 260 ]
+[ "$(grep -c 'unicodeText:' "$qml")" -eq 1897 ]
+[ "$(find "$assets" -maxdepth 1 -type f -name '*.png' | wc -l)" -eq 1897 ]
 python3 - <<'PY'
 from pathlib import Path
 import csv, re, struct
@@ -32,11 +35,17 @@ rows=list(csv.DictReader(Path('keyboard/emoji-manifest.tsv').open(encoding='utf-
 entries=re.findall(r'ListElement \{ category: "([^"]+)"; unicodeText: "([^"]+)"; assetFile: "([^"]+)" \}',qml)
 expected=[(r['category'],r['unicodeText'],r['assetFile']) for r in rows]
 assert entries == expected, 'QML mappings/order differ from emoji-manifest.tsv'
-assert len(entries)==len(rows)==260
-assert len({r['unicodeText'] for r in rows})==260 and len({r['assetFile'] for r in rows})==260
-categories=['faces/emotions','gestures/people','hearts','animals/nature','food','activities','travel','objects','symbols']
+assert len(entries)==len(rows)==1897
+assert len({r['unicodeText'] for r in rows})==1897 and len({r['assetFile'] for r in rows})==1897
+categories=['Smileys & Emotion','People & Body','Animals & Nature','Food & Drink','Travel & Places','Activities','Objects','Symbols','Flags']
 assert list(dict.fromkeys(r['category'] for r in rows))==categories
-assert [sum(r['category']==c for r in rows) for c in categories]==[59,31,15,40,30,20,25,25,15]
+assert [sum(r['category']==c for r in rows) for c in categories]==[167,385,153,135,218,85,262,223,269]
+bar=re.findall(r'ListElement \{ name: "([^"]+)"; firstIndex: (\d+); iconFile: "([^"]+)" \}',qml)
+assert [b[0] for b in bar]==categories
+for name,idx,icon in bar:
+ assert rows[int(idx)]['category']==name and (int(idx)==0 or rows[int(idx)-1]['category']!=name), f'bad firstIndex for {name}'
+ assert icon in {r['assetFile'] for r in rows}
+assert not any(0x1F3FB<=ord(ch)<=0x1F3FF for r in rows for ch in r['unicodeText']), 'skin-tone variant present'
 files={p.name for p in Path('keyboard/twemoji/72x72').glob('*.png')}
 assert files=={r['assetFile'] for r in rows}, 'asset directory must exactly match manifest'
 for r in rows:
@@ -52,12 +61,12 @@ for emoji in ('☹️','🖐️','✌️','☝️','❤️','❣️','🕷️','
 notice=Path('keyboard/twemoji/NOTICE').read_text(encoding='utf-8')
 for text in ('jdecked/twemoji','v15.1.0','Jason Sofonia','Justine De Caires','2014-2021 Twitter','CC BY 4.0'): assert text in notice, f'NOTICE missing {text}'
 install=Path('keyboard/INSTALL_MANIFEST.txt').read_text(encoding='utf-8')
-for text in ('emoticons.qml','EmojiPictureKey.qml','layouts_emoticons.conf','twemoji/LICENSE-GRAPHICS','twemoji/NOTICE','twemoji/72x72/*.png','260 PNG'):
+for text in ('emoticons.qml','EmojiPictureKey.qml','layouts_emoticons.conf','twemoji/LICENSE-GRAPHICS','twemoji/NOTICE','twemoji/72x72/*.png','1897 PNG'):
  assert text in install, f'INSTALL_MANIFEST missing {text}'
 upgrade=Path('keyboard/UPGRADE_MANIFEST.txt').read_text(encoding='utf-8')
-for text in ('260 PNG','emoji-manifest.tsv','emoticons.qml','EmojiPictureKey.qml','layouts_emoticons.conf','LICENSE-GRAPHICS','NOTICE'):
+for text in ('1897 PNG','emoji-manifest.tsv','emoticons.qml','EmojiPictureKey.qml','layouts_emoticons.conf','LICENSE-GRAPHICS','NOTICE'):
  assert text in upgrade, f'UPGRADE_MANIFEST missing {text}'
-print('260 exact mappings, original 80 retained, 9 categories, PNGs, selectors, manifests, and licensing verified')
+print('1897 exact mappings, original 80 retained, 9 categories, category bar, PNGs, selectors, manifests, and licensing verified')
 PY
 qmltest_bin=/usr/lib64/qt5/bin/qmltestrunner
 if test -x "$qmltest_bin"; then QT_QPA_PLATFORM=offscreen "$qmltest_bin" -input tests; else echo 'Qt 5 qmltestrunner unavailable; isolated touch test skipped' >&2; fi
