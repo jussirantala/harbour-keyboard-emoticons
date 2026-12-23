@@ -14,6 +14,9 @@ BackgroundItem {
         anchors.centerIn: parent
         width: Math.min(parent.width, parent.height) * 0.72
         height: width
+        sourceSize.width: width
+        sourceSize.height: width
+        asynchronous: true
         source: emojiKey.imageSource
         fillMode: Image.PreserveAspectFit
         smooth: true
