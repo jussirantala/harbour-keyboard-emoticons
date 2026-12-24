@@ -1,5 +1,5 @@
 Name:           harbour-keyboard-emoticons
-Version:        1.0.0
+Version:        1.1.0
 Release:        1
 Summary:        Color emoji keyboard layout for Sailfish OS
 License:        BSD-3-Clause AND CC-BY-4.0
@@ -45,8 +45,8 @@ install -m 0644 %{_sourcedir}/keyboard/twemoji/72x72/*.png %{buildroot}%{layoutd
 %{layoutdir}/twemoji/72x72/*.png
 
 %changelog
+* Fri Dec 25 2026 Jussi Rantala - 1.1.0-1
+- Full Emoji 15.1 set (1897 emoji, no skin tones) with a category bar.
+
 * Thu Jan 01 2026 Jussi Rantala - 1.0.0-1
 - Package the reviewed 260-emoji Sailfish OS 5.2 baseline.
-
-* Thu Dec 24 2026 Jussi Rantala - 1.0.0-1
-- Not released: full Emoji 15.1 set (1897 emoji) with a category bar.

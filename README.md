@@ -29,10 +29,10 @@ a noarch RPM on [GitHub Releases](https://github.com/jussirantala/harbour-keyboa
 ## Installation
 
 Download the RPM from [GitHub Releases](https://github.com/jussirantala/harbour-keyboard-emoticons/releases)
-(v1.0.0) and install it:
+(v1.1.0) and install it:
 
 ```sh
-devel-su pkcon install-local harbour-keyboard-emoticons-1.0.0-1.noarch.rpm
+devel-su pkcon install-local harbour-keyboard-emoticons-1.1.0-1.noarch.rpm
 ```
 
 Alternatively, tap the `.rpm` file in the file manager to trigger installation.
@@ -65,7 +65,7 @@ From the repository root:
 ```sh
 ./validate.sh
 ./scripts/build-rpm.sh
-./scripts/validate-rpm.sh dist/harbour-keyboard-emoticons-1.0.0-1.noarch.rpm
+./scripts/validate-rpm.sh dist/harbour-keyboard-emoticons-1.1.0-1.noarch.rpm
 ```
 
 `keyboard/emoji-manifest.tsv` is the canonical emoji list, generated with
