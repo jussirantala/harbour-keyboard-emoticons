@@ -19,6 +19,7 @@ rpmbuild -bb "$top/SPECS/harbour-keyboard-emoticons.spec" \
   --define "_source_date_epoch_from_changelog 1" \
   --define "clamp_mtime_to_source_date_epoch 1"
 
+rm -f "$out"/*.rpm "$out/SHA256SUMS"
 find "$top/RPMS" -type f -name '*.rpm' -exec cp '{}' "$out/" ';'
 (
   cd "$out"
