@@ -69,14 +69,15 @@ for text in ('1897 PNG','emoji-manifest.tsv','emoticons.qml','EmojiPictureKey.qm
 print('1897 exact mappings, original 80 retained, 9 categories, category bar, PNGs, selectors, manifests, and licensing verified')
 PY
 qmltest_bin=
-for candidate in /usr/lib64/qt5/bin/qmltestrunner "$(command -v qmltestrunner || true)"; do
+for candidate in /usr/lib64/qt5/bin/qmltestrunner /usr/lib/qt5/bin/qmltestrunner "$(command -v qmltestrunner || true)"; do
   # Probe the runner: on Sailfish /usr/bin/qmltestrunner is a wrapper around a missing binary.
-  if test -n "$candidate" && test -x "$candidate" && "$candidate" -help >/dev/null 2>&1; then qmltest_bin=$candidate; break; fi
+  if test -n "$candidate" && test -x "$candidate" && QT_QPA_PLATFORM=offscreen "$candidate" -help >/dev/null 2>&1; then qmltest_bin=$candidate; break; fi
 done
 if test -n "$qmltest_bin"; then
   QT_QPA_PLATFORM=offscreen "$qmltest_bin" -input tests
   echo 'Registration, lazy scrolling, direct commit, fixed controls, asset checks and touch test passed'
 else
   echo 'Qt 5 qmltestrunner unavailable; isolated touch test SKIPPED' >&2
+  if test -n "${REQUIRE_QMLTEST:-}"; then exit 1; fi
   echo 'Registration, lazy scrolling, direct commit, fixed controls, and asset checks passed (touch test skipped)'
 fi
