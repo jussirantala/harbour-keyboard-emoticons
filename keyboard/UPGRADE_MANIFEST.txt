@@ -1,6 +1,7 @@
-# Upgrade from the existing 80-emoji installation (staging only; no installation performed)
+# Upgrade of a hand-copied installation to the 1897-emoji set (staging only; no installation performed).
+# This applies only to files copied manually; RPM installs upgrade through the package (see PACKAGING.md).
 # Named backup destination on the device:
-#   /var/lib/sailfish-emoticons-layout/backups/80-emoji-before-1897/
+#   /var/lib/sailfish-emoticons-layout/backups/previous-before-1897/
 # Before replacement, copy these installed paths into that destination, preserving names:
 #   emoticons.qml
 #   EmojiPictureKey.qml
