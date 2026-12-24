@@ -15,8 +15,10 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
       - name: Install RPM tools
-        run: sudo apt-get update && sudo apt-get install --yes rpm
+        run: sudo apt-get update && sudo apt-get install --yes rpm qtdeclarative5-dev-tools qml-module-qttest qml-module-qtquick2
       - name: Build and validate
+        env:
+          REQUIRE_QMLTEST: "1"
         run: |
           ./scripts/build-rpm.sh
           rpm_file=$(find dist -maxdepth 1 -type f -name '*.rpm')

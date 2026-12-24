@@ -44,9 +44,11 @@ Item {
         }
 
         function test_verticalDragIsStolenAndDoesNotCommit() {
-            mousePress(delegate, delegate.width / 2, delegate.height - 10)
-            mouseMove(delegate, delegate.width / 2, 10, 100)
-            mouseRelease(delegate, delegate.width / 2, 10)
+            // Coordinates are relative to the Flickable, because the delegate moves while it scrolls.
+            mousePress(flickable, flickable.width / 2, 70)
+            for (var y = 60; y >= 10; y -= 10)
+                mouseMove(flickable, flickable.width / 2, y, 20)
+            mouseRelease(flickable, flickable.width / 2, 10)
             compare(commits, 0)
         }
     }
