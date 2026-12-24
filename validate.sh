@@ -74,7 +74,7 @@ for candidate in /usr/lib64/qt5/bin/qmltestrunner /usr/lib/qt5/bin/qmltestrunner
   if test -n "$candidate" && test -x "$candidate" && QT_QPA_PLATFORM=offscreen "$candidate" -help >/dev/null 2>&1; then qmltest_bin=$candidate; break; fi
 done
 if test -n "$qmltest_bin"; then
-  QT_QPA_PLATFORM=offscreen "$qmltest_bin" -input tests
+  QT_QPA_PLATFORM=offscreen QT_QUICK_BACKEND=software "$qmltest_bin" -input tests
   echo 'Registration, lazy scrolling, direct commit, fixed controls, asset checks and touch test passed'
 else
   echo 'Qt 5 qmltestrunner unavailable; isolated touch test SKIPPED' >&2
